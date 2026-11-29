@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Afrivista</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="Images/Africa.png" type="image/x-icon" />
+  </head>
+  <body>
+    <header class="nav-section">
+      <div class="nav-bar">
+        <div class="logo">
+          <img src="Images/Africa.png" alt="" />
+          <span class="logo-text">Afrivista</span>
+        </div>
+
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Tour Packages</a></li>
+          <li><a href="#">Destinations</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">Testimonials</a></li>
+        </ul>
+        <a href="#" class="btn-contact">Contact Us</a>
+      </div>
+
+      <div class="texts">
+        <h4>Discover Africa</h4>
+        <h2>The Heartbeat of the World</h2>
+        <p>
+          From the golden dunes of the Sahara to the emerald peaks of the <br />
+          Drakensberg Mountains, Africa is a continent that speaks to the soul.
+          <br />
+          Explore ancient cities, vibrant traditions, dramatic landscapes,
+          <br />
+          and heartwarming hospitality across over 50 unique countries. <br />
+          Whether you're seeking adrenaline-pumping adventures, cultural <br />
+          immersion, or peaceful escapes, Africa welcomes you with open <br />
+          arms.
+        </p>
+        <a href="#" class="btn-contact">Contact Us</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="about">
+        <div class="image">
+          <img src="Images/Girl and Man.jpg" alt="" class="girl" />
+          <img src="Images/Beach.jpg" alt="" class="beach" />
+        </div>
+
+        <div class="about-text">
+          <h3>About Us</h3>
+          <div class="text-span">
+            <h4>Explore the Heart of Africa With</h4>
+            <span><img src="Images/about us.png" alt="" /></span>
+          </div>
+          <p>
+            At AfriVista, we are passionate about showcasing the diverse beauty,
+            culture, and spirit of Africa. Our mission is to connect travelers
+            with unforgettable experiences across the continent — from the
+            golden savannahs of Kenya to the vibrant markets of Morocco, the
+            serene beaches of Seychelles to the wildlife-rich parks of South
+            Africa. With a dedicated team of travel experts, local guides, and
+            culture enthusiasts, we curate authentic and immersive journeys that
+            celebrate Africa’s rich heritage and natural wonders.
+          </p>
+        </div>
+      </section>
+
+      <section class="tour">
+        <h2>Tour Packages</h2>
+
+        <div class="tour-boxes">
+          <!-- WILDLIFE  -->
+          <div class="wildlife">
+            <img src="Images/wildfile.png" alt="" />
+            <h3>Wildlife Safaris</h3>
+            <p>
+              Get up close with Africa’s Big Five and experience nature in its
+              purest form.
+            </p>
+          </div>
+          <!-- WILDLIFE  -->
+
+          <!-- BEACH  -->
+          <div class="beach-water">
+            <img src="Images/beach.png" alt="" />
+            <h3>Beach Getaways</h3>
+            <p>Unwind on the white sands of the Indian Ocean.</p>
+          </div>
+          <!-- BEACH  -->
+
+          <!-- HERITAGE  -->
+          <div class="heritage">
+            <img src="Images/heritage.png" alt="" />
+            <h3>Heritage Trails</h3>
+            <p>
+              Trace African history from ancient civilizations to modern-day
+              stories.
+            </p>
+          </div>
+          <!-- HERITAGE  -->
+
+          <!-- CUSTOM -->
+          <div class="custom">
+            <img src="Images/custom.png" alt="" />
+            <h3>Custom Tours</h3>
+            <p>Create a journey tailored to your interests and travel style.</p>
+          </div>
+          <!-- CUSTOM -->
+        </div>
+      </section>
+
+      <section class="popular">
+        <div class="popular-text-btn">
+          <div class="popular-text">
+            <h3>Popular Destinations</h3>
+          </div>
+
+          <div class="popular-btn">
+            <a href="#" class="btn">Ancient Wonders</a>
+            <a href="#" class="btn">Wildlife</a>
+            <a href="#" class="btn">Culture</a>
+            <a href="#" class="btn">Beach</a>
+          </div>
+        </div>
+
+        <div class="popular-images">
+          <!-- EGYPT  -->
+          <div class="egypt">
+            <img src="Images/Egypt.jpg" alt="Egypt destination" />
+            <div class="egypt-text">
+              <h4>Egypt</h4>
+              <p>Pyramids of Giza & Luxor Temples</p>
+              <a href="#">Explore</a>
+            </div>
+          </div>
+          <!-- EGYPT  -->
+
+          <!-- NIGERIA -->
+          <div class="nigeria">
+            <img src="Images/Nigeria.jpg" alt="Nigeria destination" />
+            <div class="nigeria-text">
+              <h4>Nigeria</h4>
+              <p>Benin Kingdom artifacts</p>
+              <a href="#">Explore</a>
+            </div>
+          </div>
+          <!-- NIGERIA -->
+
+          <!-- SUDAN  -->
+          <div class="sudan">
+            <img src="Images/Sudan.jpg" alt="Sudan destination" />
+            <div class="sudan-text">
+              <h4>Sudan</h4>
+              <p>Forgotten pyramids of Meroë</p>
+              <a href="#">Explore</a>
+            </div>
+          </div>
+          <!-- SUDAN  -->
+
+          <!-- TUNISIA -->
+          <div class="tunisia">
+            <img src="Images/Tunisia.jpg" alt="Tunisia destination" />
+            <div class="tunisia-text">
+              <h4>Tunisia</h4>
+              <p>Roman ruins in Carthage</p>
+              <a href="#">Explore</a>
+            </div>
+          </div>
+          <!-- TUNISIA -->
+        </div>
+
+        <div class="gallery">
+          <h2>Gallery</h2>
+          <div class="gallery-images">
+            <div class="bridge">
+              <img src="Images/Brigde.jpg" alt="" />
+            </div>
+            <div class="excursion">
+              <img src="Images/Excursion.jpg" alt="" />
+            </div>
+            <div class="street">
+              <img src="Images/Street.jpg" alt="" />
+            </div>
+            <div class="alamy">
+              <img src="Images/Tunisia.jpg" alt="" />
+            </div>
+            <div class="bull">
+              <img src="Images/Bulls.jpg" alt="" />
+            </div>
+            <div class="waterfall">
+              <img src="Images/Waterfall.png" alt="" />
+            </div>
+            <div class="Clayarea">
+              <img src="Images/Clayarea.jpg" alt="" />
+            </div>
+            <div class="desert">
+              <img src="Images/Desert.jpg" alt="" />
+            </div>
+            <div class="pharaoh">
+              <img src="Images/Pharoah.jpg" alt="" />
+            </div>
+            <div class="zebra">
+              <img src="Images/Zebra.jpg" alt="" />
+            </div>
+            <div class="waterpool">
+              <img src="Images/Waterpool.jpg" alt="" />
+            </div>
+            <div class="benin">
+              <img src="Images/Nigeria.jpg" alt="" />
+            </div>
+            <div class="hill">
+              <img src="Images/Hill.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials">
+        <div class="texts">
+          <h2>Testimonials</h2>
+          <img src="Images/Girl.png" alt="" class="girl" />
+          <p>
+            A life-changing experience! From the Serengeti to the Maasai
+            villages, everything was perfectly planned.
+          </p>
+          <img src="Images/Rating.png" alt="" class="Rating" />
+        </div>
+      </section>
+
+      <section class="contact">
+        <div class="image">
+          <img src="Images/Girl and Man.jpg" alt="" class="girl" />
+          <img src="Images/Beach.jpg" alt="" class="beach" />
+        </div>
+
+        <div class="contact-section">
+          <h2>Contact Us</h2>
+
+          <form>
+            <div class="names">
+              <div>
+                <label>First name</label>
+                <input type="text" placeholder="enter first name" />
+              </div>
+
+              <div>
+                <label>Last name</label>
+                <input type="text" placeholder="enter last name" />
+              </div>
+            </div>
+
+            <label>email</label>
+            <input type="email" placeholder="enter email address" />
+
+            <label>Your Country</label>
+            <input type="text" placeholder="enter your country" />
+
+            <div class="footer">
+              <button type="submit">Contact Us →</button>
+              <a href="#">Privacy Policy</a>
+            </div>
+          </form>
+        </div>
+
+      </section>
+
+      <footer>
+        <div class="footer-logo">
+            <div class="logo">
+              <img src="Images/Africa.png" alt="" />
+              <span class="logo-text">Afrivista</span>
+            </div>
+    
+            <div class="logo-text">
+                <p>Your Gateway to Authentic African Adventures</p>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <div class="links">
+                <h3>Quick Links </h3>
+                <a href="">Home</a>
+                <a href="">About Us</a>
+                <a href="">Destinations</a>
+                <a href="">Tour Packages</a>
+                <a href="">Gallery</a>
+                <a href="">Testimonials</a>
+                <a href="">Contact Us</a>
+            </div>
+
+            <div class="links">
+                <h3>Top Destinations</h3>
+                <a href="">Nigeria</a>
+                <a href="">Kenya</a>
+                <a href="">Egypt</a>
+                <a href="">South Africa</a>
+                <a href="">Morocco</a>
+                <a href="">Rwanda</a>
+                <a href="">Zanzibar</a>
+            </div>
+
+            <div class="links">
+                <h3>Legal & Support  </h3>
+                <a href="">Terms of Service</a>
+                <a href="">Privacy Policy</a>
+                <a href="">Refund Policy</a>
+                <a href="">FAQ’s</a>
+            </div>
+        </div>
+
+      </footer>
+    </main>
+  </body>
+</html>

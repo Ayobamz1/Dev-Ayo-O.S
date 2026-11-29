@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palmpay | Say yes to more</title>
+    <link rel="icon" href="images/palmpay.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVIGATION BAR -->
+
+    <header class="site-header">
+      <nav class="nav-bar">
+        <a class="brand" href="#">
+          <img src="Images/imgi_1_logo.0wv~imdq~cwkl.png" alt="PalmPay" />
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#company">Company</a></li>
+          <li><a href="#personal">Personal</a></li>
+          <li><a href="#business">Business</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#newsroom">Newsroom</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="btn" type="button">Log In</button>
+          <button class="country-picker" type="button">
+            <img src="Images/imgi_2_NG.png" alt="" />
+            <span>Nigeria</span>
+            <span aria-hidden="true">⌄</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- NAVIGATION BAR ENDS-->
+    <main>
+      <!-- SMARTER SECTION  -->
+
+      <section class="hero" id="personal">
+        <div class="hero-content">
+          <div class="hero-copy">
+            <h1>
+              The Smarter Way <br />
+              to Bank is Here
+            </h1>
+            <p>Tools to help you pay, earn, save and grow — all in one app.</p>
+          </div>
+
+          <div class="download-links">
+            <a href="#"
+              ><img src="Images/imgi_4_googlePlay.10a42l7j6egjk.png" alt="Get it on Google Play"
+            /></a>
+            <a href="#"
+              ><img src="Images/imgi_5_appStore.13rh-5r8ebl.b.png" alt="Download on the App Store"
+            /></a>
+          </div>
+
+          <div class="trust-badges">
+            <div class="trust-badge">
+              <span>Licensed by<br />the CBN</span>
+              <img src="Images/imgi_33_cbn-logoce1bb8a4-8c3d-41.png" alt="Central Bank of Nigeria" />
+            </div>
+            <div class="trust-badge">
+              <span>Deposits<br />insured by</span>
+              <img src="Images/imgi_34_ndic-logo692f8635-19ab-46.png" alt="NDIC" />
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-person">
+          <img src="Images/girl.png" alt="Woman using PalmPay" />
+        </div>
+      </section>
+
+      <div class="platform-strip">
+        <img src="Images/imgi_7_bannera8a622c8-5a92-4e.png" alt="Available on Android and iOS" />
+      </div>
+
+
+      <!-- BUILT  -->
+      <section class="built" id="company">
+        <div class="section-heading">
+          <div class="head">
+            <h2>Built For People Going Places</h2>
+            <p>Earn more, save smarter, and level up your life</p>
+          </div>
+  
+          <div class="flex">
+            <div class="rectangle-box">
+              <h3>Unlimited Free Transfers</h3>
+              <div>Fast, free & reliable transfers to other PalmPay users and banks</div>
+            </div>
+  
+             <div class="rectangle-box">
+              <h3>Up to 20% Savings Interest</h3>
+              <div>Earn interest daily, withdraw anytime</div>
+            </div>
+  
+             <div class="rectangle-box">
+              <h3>Cashback on bills & more</h3>
+              <div>Get rewarded for your everyday spending</div>
+            </div>
+          </div>
+
+          <div class="atm">
+            <img src="Images/imgi_8_skatedc7a5674-a34a-4e.png" alt="">
+          </div>
+        
+        </div>
+      
+      </section>
+
+      <!-- BUILT  -->
+
+      <!-- STOP  -->
+      <section class="stop">
+        <div class="money">
+          <h3>Stop paying to send <br> money</h3>
+          <div class="par">PalmPay gives you <br> <span class="free">unlimited free bank transfers</span> <br>-no daily limits, no hidden fees.</div>
+  
+          <div class="percent">99.95% success rate within 10 seconds!</div>
+        </div>
+
+        <div class="img">
+          <img src="Images/imgi_9_friendde28b7a3-ba24-40.jpg" alt="">
+        </div>
+      </section>
+
+      <!-- STOP  -->
+
+      <!-- EARN  -->
+        <section class="earn">
+          <div class="img">
+              <img src="Images/imgi_10_man2fbe4333-1784-4b.jpg" alt="">
+          </div>
+
+        <div class="savings">
+          <h3>Earn up to 20% on <div class="your"> your savings</div></h3>
+          <div class="par">You work hard for your money. We <br> work just as hard for you. Pick from <br> <span class="and">flexible and fixed plans</span> to help you <br> <div class="reach">reach your goals faster</div></div>
+  
+          <div class="percent">Interest paid daily. Withdraw anytime.</div>
+        </div>
+      </section>
+
+      <!-- EARN  -->
+
+      <!-- DEBIT  -->
+              <section class="stop">
+        <div class="money">
+          <h3>A debit card that <br> works</h3>
+          <div class="par">Shop online & in-store. Enjoy <br>lower fees and exclusive <br>merchant offers.</div>
+  
+          <div class="percent">Transact & earn rewards daily!</div>
+        </div>
+
+        <div class="img">
+          <img src="Images/imgi_11_cardc0446b7c-0f0a-49.png" alt="">
+        </div>
+      </section>
+
+      <!-- DEBIT  -->
+
+      <!-- CREDIT  -->
+        <section class="earn">
+          <div class="img">
+              <img src="Images/imgi_12_girl8d8a28aa-9ae2-47.jpg" alt="">
+          </div>
+
+        <div class="credit">
+          <h3>  Get credit when you<div class="your">need it</div></h3>
+          <div class="par">With instant approval and<br>transparent pricing, credit on<br>PalmPay helps you move forward.</div>
+  
+          <div class="percent">Fuel your next move</div>
+        </div>
+      </section>
+
+      <!-- CREDIT  -->
+
+      <!-- CAHSBACK  -->
+        <section class="stop">
+        <div class="money">
+          <h3>Cashback on bills &<br> more</h3>
+          <div class="par">From airtime and bills to shopping, <br>get extra value when paying with<br>PalmPay.</div>
+  
+          <div class="percent">Transact & earn rewards daily!</div>
+        </div>
+
+        <div class="img">
+          <img src="Images/imgi_13_boy7507e911-efb3-48.jpg" alt="">
+        </div>
+      </section>
+      <!-- CAHSBACK  -->
+
+      <!-- LIFE  -->
+          <section class="earn">
+          <div class="img">
+              <img src="Images/imgi_14_famlily4e071cff-a8b0-45.jpg" alt="">
+          </div>
+
+        <div class="credit">
+          <h3>  Life happens. Be<div class="covered">covered.</div></h3>
+          <div class="get">Get quick, reliable protection<br>for health, phones, and more -<br>no paperwork needed.</div>
+  
+          <div class="percent">Fuel your next move</div>
+        </div>
+      </section>
+        
+      <!-- LIFE  -->
+
+      <!-- SAFE  -->
+      <section class="safe-section">
+        <div class="sec-head">
+          <h3>Your money's safe space</h3>
+        </div>
+
+            <div class="safes">
+            <div class="safe">
+              <span>Licensed by<br />the CBN</span>
+              <img src="Images/imgi_33_cbn-logoce1bb8a4-8c3d-41.png" alt="Central Bank of Nigeria" />
+            </div>
+            <div class="safe">
+                <span>Deposits<br />insured by</span>
+                <img src="Images/imgi_34_ndic-logo692f8635-19ab-46.png" alt="NDIC" />
+              </div>
+            </div>
+
+        <div class="info">
+          <div class="CBN">
+            <h3>Licenced by the CBN</h3>
+            <p>We are fully licensed by the Central Bank of Nigeria, so you can bank with confidence knowing your money is always in safe hands.</p>
+          </div>
+          <div class="rec"></div>
+          <div class="CBN">
+            <h3>Reliable</h3>
+            <p>We safeguard your data and funds with advanced encryption, fraud detection, and multiple authentication layers.</p>
+          </div>
+          <div class="rec"></div>
+
+          <div class="CBN">
+            <h3>24/7 Support</h3>
+            <p>Our customer care and fraud desk are available 24/7, with in-app reporting tools for instant support whenever you need it.</p>
+          </div>
+        </div>
+      </section>
+      <!-- SAFE  -->
+
+        <section class="love-section">
+          <div class="loved">
+            <h3>Loved by 40 Million Users</h3>
+            <p>We are the highest-rated fintech app in Africa, with a 4.6*  <br>rating on the Google Play Store across 1.09 million reviews. </p>
+          </div>
+
+          <div class="anna">
+            <img src="Images/imgi_15_image2751ecc0-85bf-4e.png" alt="" class="a"><span>Anna</span>
+            <img src="Images/imgi_16_image59a9253c-a029-4e.png" alt="" class="star"><span class="date">8/19/25</span>
+            <p>One of the best banking apps at the moment. Quick transactions, PalmPoints, betting discounts, and Coupon that reward users. In fact, it's the only banking app with so many benefits for its users. For me, it's PalmPay forever. Highly recommended for an amazing banking experience.</p>
+          </div>
+
+          <div class="div-image">
+            <img src="Images/imgi_17_googlePlayBlack.14g4bi4t0cot0.png" alt="">
+            <img src="Images/imgi_18_appStoreBlack.0qykkv_gwm7n7.png" alt="">
+          </div>
+      </section>
+
+      <section class="hand">
+        <div class="h">
+          <img src="Images/imgi_19_test14cd7c07-4b3b-45.png" alt="" class="hand-phone">
+
+          <h3>Download the <br> PalmPay app now <br> and discover a <br> smarter way to bank</h3>
+                    
+          <div class="h-image">
+            <img src="Images/imgi_17_googlePlayBlack.14g4bi4t0cot0.png" alt="">
+            <img src="Images/imgi_18_appStoreBlack.0qykkv_gwm7n7.png" alt="">
+          </div>
+        </div>
+
+      </section>
+
+      <section class="million">
+        <div class="join-img">
+          <h3>Join <strong>40 million</strong> users who love PalmPay</h3>
+          <img src="Images/imgi_39_footerBg.0ehbqz15_4v0l.png" alt="">
+        </div>
+      </section>
+
+      <!-- FOOTER-SECTION  -->
+
+      <footer>
+        <div class="footer-column">
+          <div class="images">
+            <img src="Images/imgi_20_logoLight.03t~axsww.wio.png" alt="" class="pam">
+            <img src="Images/imgi_21_centralBank.06l989er.04u6.png" alt="">
+            <img src="Images/imgi_22_PCI.0w5q6fm.2bxmb.png" alt="">
+            <img src="Images/imgi_23_NDIC.0bs_dau9n0-75.png" alt="">
+            <img src="Images/imgi_24_NDPC.0154fag4w-0ns.png" alt="">
+            <img src="Images/imgi_25_fccpc.0y3b.s2nlhbue.png" alt="">
+          </div>
+
+          <div class="personal">
+            <h3>Personal</h3>
+            <a href="#">Palmpay App</a>
+            <a href="#">Send and Receive Money</a>
+            <a href="#">Bill Payment</a>
+            <a href="#">Buy and Shop</a>
+          </div>
+
+          <div class="personal">
+            <h3>Business</h3>
+            <a href="#">Payin</a>
+            <a href="#">Payout</a>
+            <a href="#">POS</a>
+            <a href="#">Pay with Transfer</a>
+            <a href="#">Business Account</a>
+            <a href="#">Management</a>
+            <a href="#">Agent Network</a>
+          </div>
+
+          <div class="personal">
+            <h3>Company</h3>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">POS</a>
+            <a href="#">Press and Media</a>
+            <a href="#">Contact</a>
+            <a href="#">Careers</a>
+          </div>
+
+          <div class="personal">
+            <h3>Legal</h3>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cookie Policy</a>
+            <a href="#">Loan Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Complaints</a>
+          </div>
+          <p>© 2026 PalmPay. All rights reserved.</p>
+        </div>
+      </footer>
+      <!-- FOOTER-SECTION  -->
+    </main>
+  </body>
+</html>

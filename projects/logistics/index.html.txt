@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logistics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h3>Logo</h3>
+
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Track Shipment</a></li>
+                <li><a href="">About Us</a></li>
+                <li><a href="">Contact Us</a></li>
+            </ul>
+
+            <a href="#" class="nav-btn">Get A Quote</a>
+        </nav>
+
+        <div class="header-texts">
+            <h1>Reliable Global Shipping — By Land, Air, and Sea</h1>
+            <p>Your trusted partner in national and international logistics. Fast, secure, and efficient shipping solutions across the globe.</p>
+
+            <a href="#" class="header1">Get A Quote</a>
+            <a href="#" class="header2">Learn More</a>
+        </div>
+    </header>
+
+    <section>
+        <div class="hero-section">
+            <div class="line1"></div>
+            <h2>Our Services</h2>
+            <div class="line2"></div>
+            <p>What we can do for you and your company?</p>
+        </div>
+
+       <div class="hero-images">
+        <div class="grid">
+            <div class="airplane">
+                <img src="Images/airplane.png" alt="">
+                <h3>AIR FREIGHT <br>TRANSPORTATION</h3>
+            </div>
+
+            <div class="site">
+                <img src="Images/Site.png" alt="">
+                <h3>SHIPPING<br>TRANSPORTATION</h3>
+            </div>
+
+            <div class="truck">
+                <img src="Images/Truck.png" alt="">
+                <h3>TRUCK <br>TRANSPORTATION</h3>
+            </div>
+        </div>
+       </div>
+    </section>
+
+
+</body>
+</html>

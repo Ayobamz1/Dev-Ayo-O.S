@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Installation - Linux / Unix / macOS</title>
+  </head>
+  <body>
+    <section>
+      <h2>Installation - Linux / Unix / macOS #</h2>
+      <h3>Downloading the Composer Executable #</h3>
+      <p>
+        Composer offers a convenient installer that you can execute directly
+        from the command line. Feel free to <a href="">download this file</a> or
+        review it on<br />
+        <a href="">GitHub</a> if you wish to know more about the inner workings
+        of the installer. The source is plain PHP.
+      </p>
+      <h3>Locally #</h3>
+      <p>
+        To install Composer locally, run the installer in your project
+        directory. See <a href="">the Download page</a> for instructions.
+      </p>
+      <p>
+        The installer will check a few PHP settings and then download
+        composer.phar to your working directory. This file is the Composer<br />
+        binary. It is a PHAR (PHP archive), which is an archive format for PHP
+        which can be run on the command line, amongst other things.
+      </p>
+      <p>Now run php composer.phar in order to run Composer.</p>
+      <p>
+        You can install Composer to a specific directory by using the
+        --install-dir option and additionally (re)name it as well using the
+        --filename option. When running the installer when following
+        <a href="">the Download page instructions</a> add the following
+        parameters:
+      </p>
+      <p>php composer-setup.php --install-dir=bin --filename=composer</p>
+      <p>Now run php bin/composer in order to run Composer.</p>
+      <h3>Globally #</h3>
+      <p>
+        You can place the Composer PHAR anywhere you wish. If you put it in a
+        directory that is part of your PATH, you can access it globally. <br />
+        On Unix systems you can even make it executable and invoke it without
+        directly using the php interpreter.
+      </p>
+      <p>
+        After running the installer following
+        <a href="">the Download page instructions</a> you can run this to move
+        composer.phar to a directory that is in your <br />path:
+      </p>
+      <p>mv composer.phar /usr/local/bin/composer</p>
+      <p>
+        If you like to install it only for your user and avoid requiring root
+        permissions, you can use ~/.local/bin instead which is available by
+        default on some Linux distributions.
+      </p>
+      <p>
+        <strong>Note:</strong> If the above fails due to permissions, you may
+        need to run it again with sudo.
+      </p>
+      <p>
+        <strong>Note:</strong> On some versions of macOS the /usr directory does
+        not exist by default. If you receive the error <br />
+        "/usr/local/bin/composer: No such file or directory" then you must
+        create the directory manually before proceeding: <br />
+        mkdir -p /usr/local/bin.
+      </p>
+      <p>
+        <strong>Note:</strong> For information on changing your PATH, please
+        read the <a href="">Wikipedia article</a> and/or use your search engine
+        of choice.
+      </p>
+      <p>
+        Now run composer in order to run Composer instead of php composer.phar.
+      </p>
+    </section>
+  </body>
+</html>

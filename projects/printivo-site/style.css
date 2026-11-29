@@ -1,0 +1,1605 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  font-family: "DM Serif Display", serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.upper-bar {
+  background: #f7f6f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 130px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  width: 1500px;
+  margin: 0 auto;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.bar-links {
+  display: flex;
+  gap: 50px;
+}
+
+.bar-links a {
+  font-size: 12px;
+  color: #585e68b9;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  gap: 40px;
+}
+
+.help {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: #616874b4;
+  font-weight: 600;
+}
+
+.help h4 {
+  margin-bottom: -20px;
+}
+
+.help a {
+  color: #48aef7;
+  text-decoration: none;
+}
+
+.countries {
+  display: flex;
+  gap: 50px;
+}
+
+.country {
+  font-size: 13px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 8px 18px;
+  font-weight: 600;
+  color: #4a5568c0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.navlinks {
+  margin: 0 auto;
+  width: 1500px;
+  background: #ece8d9;
+  height: 70px;
+  padding: 20px 130px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  animation: navbarColor linear both;
+  animation-timeline: scroll();
+  animation-range: entry 0px exit 150px;
+}
+
+@keyframes navbarColor {
+  /* 0% {
+        background-color: #ECE8D9;
+    }
+
+    100% {
+        background-color: white;
+    } */
+
+  to {
+    background-color: #fff;
+    color: #000;
+  }
+}
+
+.right-nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.links {
+  display: flex;
+  gap: 30px;
+}
+
+.links a {
+  color: #4a5568d8;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.login a {
+  color: #4a5568d8;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.login .sign {
+  color: #d64357d8;
+}
+
+.hero {
+  margin: 0 auto;
+  width: 1500px;
+  height: 445px;
+  background: #ece8d9;
+  padding: 30px 130px;
+}
+
+.hero-section .text h2 {
+  font-family: "DM Serif Display", serif;
+  font-size: 67px;
+  color: #384a62;
+  font-weight: 500;
+}
+
+.hero-section .text p {
+  font-size: 24px;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  color: #7d7b85;
+}
+
+form {
+  margin: 40px 0;
+}
+
+form label {
+  display: block;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #4f5e71;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+form input {
+  border: none;
+  margin: 10px 0;
+  padding: 40px 20px;
+  width: 50%;
+}
+
+form input::placeholder {
+  font-size: 17px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 550;
+  opacity: 0.5;
+}
+
+input:focus {
+  outline: none;
+}
+
+form span {
+  position: relative;
+  right: 40px;
+  cursor: pointer;
+}
+
+.hero-image img {
+  width: 460px;
+  position: relative;
+  bottom: 300px;
+  left: 910px;
+  margin: auto;
+}
+
+/* HERO-SECTION ENDS  */
+
+/* PRODUCTS */
+.products {
+  width: 1230px;
+  padding: 40px 0;
+  margin: 50px auto;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.products .texts {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.products .texts h2 {
+  color: #384a71;
+  font-family: "DM Serif Display", serif;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.products .texts a {
+  color: #de9598;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.products-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.products-boxes .boxes {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.products-boxes .boxes .image-container {
+  width: 285px;
+  height: 220px;
+  overflow: hidden;
+}
+
+.products-boxes .boxes .image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.products-boxes .boxes .image-container:hover img {
+  transform: scale(1.1);
+}
+
+.products-boxes .boxes .sub {
+  /* width: 24.5%; */
+  border: 1px solid #d4d1d1;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0px 20px 130px #0000002f;
+}
+
+.boxes .sub h3 {
+  color: #4f5e71;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.boxes .sub p {
+  color: #766f74;
+  font-size: 12.8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.boxes .sub h2 {
+  font-size: 20px;
+  color: #303030;
+  margin-bottom: 30px;
+}
+
+.boxes .sub span {
+  color: #766f74;
+  font-size: 12.8px;
+  font-weight: 700;
+}
+
+.boxes .sub a {
+  background: #d77f81;
+  padding: 12px 15px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 3px;
+}
+/* PRODUCTS */
+
+/* NIGERIA */
+.nigeria {
+  width: 1230px;
+  padding: 40px 0;
+  margin: 50px auto;
+  background: #fff;
+}
+
+.nigeria .text .crown {
+  font-size: 30px;
+  font-family: "DM Serif Display", serif;
+  font-weight: 560;
+  color: #2d4d6d;
+  margin-bottom: 10px;
+  /* word-spacing: 3px; */
+  letter-spacing: 2px;
+}
+
+.nigeria .text .par {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 23px;
+  font-weight: 600;
+  color: #757373;
+  margin-bottom: 20px;
+}
+
+.nigeria .image img {
+  width: 100%;
+}
+/* NIGERIA */
+
+/* CUSTOMERS */
+.customer {
+  margin: 0 auto;
+  width: 1500px;
+  background: #edf6fd;
+  padding: 60px 130px;
+}
+
+.customer .text h2 {
+  color: #384a62;
+  font-size: 30px;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.customer .box {
+  background: #fff;
+  padding: 20px 30px;
+  border: 1px solid #c7c5c583;
+  width: 400px;
+  display: flex;
+  gap: 20px;
+  box-shadow: 2px 2px 15px #dddddd96;
+}
+
+.customer .box .img {
+  background: #fff;
+  border: 1px solid #bebebe81;
+  border-radius: 50%;
+  width: 30px;
+  height: 27px;
+  padding: 5px;
+  /* object-fit: cover; */
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+}
+
+.customer .box .texts {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.customer .box .texts .head {
+  font-size: 15px;
+  font-weight: 600;
+  color: #566170;
+  margin-bottom: 20px;
+}
+
+.customer .box .texts .head a {
+  color: #57b9f5;
+}
+
+.customer .box .texts .detail {
+  font-size: 16px;
+  font-weight: 400;
+  color: #636b75;
+  margin-bottom: 20px;
+}
+
+.customer .box .texts .detail a {
+  color: #57b9f5;
+}
+
+.customer .boxes {
+  display: flex;
+  gap: 30px;
+}
+
+/* CUSTOMERS */
+
+/* COUNT  */
+.count {
+  width: 1230px;
+  padding: 40px 0;
+  margin: 50px auto;
+  background: #fff;
+}
+
+.count .text h2 {
+  color: #384a62;
+  font-size: 30px;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+}
+
+.count .box {
+  background: #fff;
+  padding: 20px 30px;
+  width: 400px;
+  display: flex;
+  gap: 60px;
+}
+
+.count .box .img {
+  width: 30px;
+  height: 27px;
+  padding: 5px;
+  /* object-fit: cover; */
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+}
+
+.count .box .texts {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.count .box .texts .head {
+  font-size: 15px;
+  font-weight: 600;
+  color: #566170;
+  margin-bottom: 15px;
+}
+
+.count .box .texts .head a {
+  color: #57b9f5;
+}
+
+.count .box .texts .detail {
+  font-size: 16px;
+  font-weight: 400;
+  color: #636b75;
+  margin-bottom: 20px;
+}
+
+.count .box .texts .detail a {
+  color: #57b9f5;
+}
+
+.count .boxes {
+  display: flex;
+  gap: 30px;
+}
+/* COUNT  */
+
+.amazing {
+  background: #f7f6f4;
+  margin: 0 auto;
+  width: 1500px;
+  padding: 60px 130px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.amazing .text h2 {
+  color: #384a62;
+  font-size: 30px;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.amazing .patner {
+  display: flex;
+  flex-direction: column;
+}
+
+.amazing .patner img {
+  margin-bottom: 10px;
+}
+
+.amazing .patner a {
+  text-decoration: underline;
+  color: #384a62;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.amazing .flex {
+  display: flex;
+  gap: 100px;
+}
+/* AMAZING  */
+
+/* FOOTER  */
+footer {
+  background: #384a62;
+  margin: 0 auto;
+  width: 1500px;
+  padding: 60px 130px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #dad8cd;
+  margin-bottom: 10px;
+}
+
+.footer-column li {
+  list-style: none;
+}
+
+.footer-column li a {
+  text-decoration: none;
+  color: #ffff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.footer-column {
+  display: flex;
+  gap: 200px;
+}
+
+.column .boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.column .box .image2 img {
+  width: 150px;
+}
+
+.column .box .image3 img {
+  width: 150px;
+}
+/* FOOTER  */
+
+.copyright {
+  background: #cbcac8;
+  margin: 0 auto;
+  padding: 50px 0;
+  width: 1500px;
+  text-align: center;
+}
+
+.copyright h3 {
+  font-size: 16px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  color: #545c66;
+  font-weight: 400;
+}
+
+/* Hide the checkbox and menu button on desktop */
+#menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+}
+
+/* MOBILE MENU */
+@media screen and (max-width: 600px) {
+  /* .upper-bar {
+    display: none;
+  } */
+  .navlinks {
+    position: sticky;
+  }
+
+  /* Show the menu button */
+  .menu-icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+    order: 2;
+  }
+
+  .menu-icon span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #384a62;
+    border-radius: 3px;
+  }
+
+  /* Hide the links until the menu is clicked */
+  .right-nav {
+    display: none;
+    width: 100%;
+    order: 3;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding-top: 20px;
+  }
+
+  .links,
+  .login {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .links a,
+  .login a {
+    font-size: 15px;
+  }
+
+  /* Show links when the checkbox is checked */
+  #menu-toggle:checked ~ .right-nav {
+    display: flex;
+  }
+}
+
+/* TABLET VIEW  */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  /* GENERAL WIDTHS */
+  .upper-bar,
+  .navlinks,
+  .hero,
+  .customer,
+  .amazing,
+  footer,
+  .copyright {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .products,
+  .nigeria,
+  .count {
+    width: 90%;
+    max-width: 1230px;
+  }
+
+  /* TOP BAR */
+  .upper-bar {
+    padding: 12px 25px;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .bar-links {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .right {
+    gap: 20px;
+  }
+
+  .countries {
+    gap: 12px;
+  }
+
+  .country {
+    padding: 7px 12px;
+  }
+
+  /* NAVIGATION */
+  .navlinks {
+    height: auto;
+    min-height: 70px;
+    padding: 18px 25px;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .print img {
+    max-width: 150px;
+    height: auto;
+  }
+
+  .right-nav {
+    margin-left: auto;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .links {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .links a,
+  .login a {
+    font-size: 13px;
+  }
+
+  .login {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    height: auto;
+    padding: 35px 5%;
+  }
+
+  .hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+  }
+
+  .hero-section .text {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .hero-section .text h2 {
+    font-size: clamp(40px, 5vw, 60px);
+  }
+
+  .hero-section .text p {
+    font-size: 20px;
+  }
+
+  form {
+    margin: 30px 0;
+  }
+
+  form label {
+    font-size: 15px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .search-box input {
+    width: 100%;
+    min-width: 0;
+    padding: 25px 45px 25px 15px;
+  }
+
+  form input::placeholder {
+    font-size: 14px;
+  }
+
+  .search-box span {
+    position: absolute;
+    right: 15px;
+  }
+
+  .hero-image {
+    flex: 0 1 40%;
+    min-width: 0;
+  }
+
+  .hero-image img {
+    position: static;
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+  }
+
+  /* PRODUCTS */
+  .products {
+    padding: 30px 0;
+    margin: 25px auto;
+  }
+
+  .products-boxes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .products-boxes .boxes {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .products-boxes .boxes .image-container {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.3 / 1;
+  }
+
+  .products-boxes .boxes .image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .products-boxes .boxes .sub {
+    width: 100%;
+    padding: 18px;
+  }
+
+  .boxes .sub a {
+    display: inline-block;
+    max-width: 100%;
+    font-size: 14px;
+  }
+
+  /* NIGERIA SECTION */
+  .nigeria {
+    padding: 30px 0;
+    margin: 25px auto;
+  }
+
+  .nigeria .text .crown {
+    font-size: 27px;
+    letter-spacing: 1px;
+  }
+
+  .nigeria .text .par {
+    font-size: 19px;
+    line-height: 1.6;
+  }
+
+  .nigeria .image img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* CUSTOMER REVIEWS */
+  .customer {
+    padding: 45px 5%;
+  }
+
+  .customer .boxes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .customer .box {
+    width: 100%;
+    min-width: 0;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .customer .box .texts {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .customer .box .texts .detail {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* COUNT ON US */
+  .count {
+    padding: 30px 0;
+    margin: 30px auto;
+  }
+
+  .count .boxes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .count .box {
+    width: 100%;
+    min-width: 0;
+    padding: 20px 12px;
+    gap: 20px;
+  }
+
+  .count .box .texts {
+    min-width: 0;
+  }
+
+  .count .box .texts .detail {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* PARTNERS */
+  .amazing {
+    padding: 45px 5%;
+  }
+
+  .amazing .flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+  }
+
+  .amazing .patner {
+    flex: 0 1 calc(33.333% - 25px);
+    min-width: 0;
+  }
+
+  .amazing .patner img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .amazing .patner a {
+    font-size: 14px;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 45px 5%;
+  }
+
+  .footer-column {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+  }
+
+  .footer-column > .column {
+    min-width: 0;
+  }
+
+  .column .boxes .image {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .column .boxes .image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* COPYRIGHT */
+  .copyright {
+    padding: 30px 20px;
+  }
+}
+
+/* MOBILE VIEW  */
+
+@media screen and (max-width: 600px) {
+  /* GENERAL WIDTHS */
+  .upper-bar,
+  .navlinks,
+  .hero,
+  .customer,
+  .amazing,
+  footer,
+  .copyright {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .products,
+  .nigeria,
+  .count {
+    width: 92%;
+    max-width: 100%;
+  }
+
+  /* TOP BAR */
+  .bar-links {
+    display: none;
+  }
+
+  .help {
+    /* margin-left: 40px; */
+    width: 60px;
+    height: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    gap: 20px;
+  }
+
+  .country {
+    padding: 10px;
+  }
+
+  .help h4,
+  .or {
+    display: none;
+  }
+
+  /* NAVIGATION */
+  .navlinks {
+    height: auto;
+    min-height: 0;
+    padding: 16px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .print img {
+    display: block;
+    width: 140px;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .right-nav {
+    width: 100%;
+    margin-left: 0;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    background: #fff;
+    transition:
+      opacity 0.4s ease-in,
+      transform 0.4s ease-in,
+      visibility 0.4s ease-in;
+  }
+
+  .links {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 14px 18px;
+  }
+
+  .links a {
+    font-size: 13px;
+  }
+
+  .login {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .login a {
+    font-size: 13px;
+  }
+
+  .login img {
+    max-width: 25px;
+    height: auto;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    height: auto;
+    padding: 35px 18px;
+  }
+
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .hero-image {
+    display: none;
+  }
+
+  .hero-section .text {
+    width: 100%;
+  }
+
+  .hero-section .text h2 {
+    font-size: clamp(38px, 10vw, 52px);
+    line-height: 1.15;
+  }
+
+  .hero-section .text p {
+    font-size: 19px;
+    line-height: 1.5;
+  }
+
+  form {
+    width: 100%;
+    margin: 25px 0;
+  }
+
+  form label {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .search-box input {
+    width: 100%;
+    min-width: 0;
+    padding: 20px 45px 20px 14px;
+    margin: 8px 0;
+  }
+
+  form input::placeholder {
+    font-size: 13px;
+  }
+
+  .search-box span {
+    position: absolute;
+    right: 14px;
+  }
+
+  .search-box span img {
+    max-width: 22px;
+    height: auto;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-image img {
+    position: static;
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  /* PRODUCTS */
+  .products {
+    padding: 25px 0;
+    margin: 20px auto;
+  }
+
+  .products .texts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .products .texts h2 {
+    font-size: 25px;
+    line-height: 1.3;
+  }
+
+  .products .texts a {
+    font-size: 14px;
+  }
+
+  .products-boxes {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .products-boxes .boxes {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .products-boxes .boxes .image-container {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.3 / 1;
+  }
+
+  .products-boxes .boxes .image-container img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .products-boxes .boxes .sub {
+    width: 100%;
+    padding: 18px;
+  }
+
+  .boxes .sub h3 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .boxes .sub h2 {
+    font-size: 19px;
+    margin-bottom: 22px;
+  }
+
+  .boxes .sub a {
+    display: inline-block;
+    max-width: 100%;
+    padding: 11px 12px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  /* NIGERIA SECTION */
+  .nigeria {
+    padding: 25px 0;
+    margin: 20px auto;
+  }
+
+  .nigeria .text .crown {
+    font-size: 25px;
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+
+  .nigeria .text .par {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .nigeria br {
+    display: none;
+  }
+
+  .nigeria .image img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* CUSTOMER REVIEWS */
+  .customer {
+    padding: 35px 16px;
+  }
+
+  .customer .text h2 {
+    font-size: 25px;
+    line-height: 1.4;
+  }
+
+  .customer .boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .customer .box {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .customer .box .texts .head {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+  }
+
+  .customer .box .texts .detail {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* COUNT ON US */
+  .count {
+    padding: 25px 0;
+    margin: 25px auto;
+  }
+
+  .count .text h2 {
+    font-size: 25px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+  }
+
+  .count .boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .count .box {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 100px 8px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* gap: 18px; */
+  }
+
+  .count .box .img {
+    display: block;
+  }
+
+  .count .box .texts {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .count .box .texts .head {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+
+  .count .box .texts .detail {
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  /* PARTNERS */
+  .amazing {
+    padding: 60px 20px;
+  }
+
+  .amazing .text h2 {
+    font-size: 23px;
+    line-height: 1.4;
+  }
+
+  .amazing .flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px 16px;
+  }
+
+  .amazing .patner {
+    width: 170px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .amazing .patner img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .amazing .patner a {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 35px 20px;
+  }
+
+  .footer-column {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .footer-column > .column {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .footer-column h4 {
+    font-size: 18px;
+  }
+
+  .footer-column li a {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .column .boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .column .boxes .image {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .column .boxes .image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* COPYRIGHT */
+  .copyright {
+    padding: 25px 16px;
+  }
+
+  .copyright .text h3 {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}

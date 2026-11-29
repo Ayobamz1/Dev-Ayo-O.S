@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Download</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>
+      <img src="image/Composer.webp" alt="" width="80" />
+      <a href="home.html">Home</a> |
+      <a href="getting started.html">Getting Started</a> |
+      <a href="download.html">Download</a> |
+      <a href="documentation.html">Documentation</a> |
+      <a href="browse package.html">Browse Packages</a>
+    </h1>
+    <main>
+      <section>
+        <h2>
+          <span>Download Composer</span>
+          <span>Latest: v2.10.2</span>
+        </h2>
+
+        <h2>Windows Installer</h2>
+        <p>
+          The installer - which requires that you have PHP already installed -
+          will download Composer for you and set up your PATH environment <br />
+          variable so you can simply call composer from any directory.
+        </p>
+        <p>
+          Download and run <a href="Composer-Setup.exe">Composer-Setup.exe</a> -
+          it will install the latest composer version whenever it is executed.
+        </p>
+        <h2>Command-line installation</h2>
+        <p>
+          To quickly install Composer in the current directory, run the
+          following script in your terminal. To automate the installation, use
+          the guide
+          <a href="on installing Composer programmatically."
+            >on <br />
+            installing Composer programmatically.</a
+          >
+        </p>
+        <b
+          ><p>
+            php -r "copy('https://getcomposer.org/installer',
+            'composer-setup.php');" <br />
+            php -r "if (hash_file('sha384', 'composer-setup.php') ===
+            'c8b085408188070d5f52bcfe4ecfbee5f727afa458b2573b8eaaf77b3419b0bf2768dc67c86944da1544f06fa544fd47')
+            { echo 'Installer verified'.PHP_EOL; } else { echo 'Installer
+            corrupt'.PHP_EOL; unlink('composer-setup.php'); exit(1); }" <br />
+            php composer-setup.php <br />
+            php -r "unlink('composer-setup.php');"
+          </p></b
+        >
+        <p>
+          This installer script will simply check some php.ini settings, warn
+          you if they are set incorrectly, and then download the latest <br />
+          composer.phar in the current directory. The 4 lines above will, in
+          order:
+        </p>
+        <ul>
+          <li>Download the installer to the current directory</li>
+          <li>
+            Verify the installer SHA-384, which you can also
+            <a href="cross-check here">cross-check here</a>
+          </li>
+          <li>Run the installer</li>
+          <li>Remove the installer</li>
+        </ul>
+        <p>
+          Most likely, you want to put the composer.phar into a directory on
+          your PATH, so you can simply call composer from any directory
+          <br />(Global install), using for example:
+        </p>
+        <b><p>sudo mv composer.phar /usr/local/bin/composer</p></b>
+        <p>
+          For details,
+          <a href="see the instructions on how to install Composer globally."
+            >see the instructions on how to install Composer globally.</a
+          >
+        </p>
+        <p>
+          <strong>WARNING:</strong>Please do not redistribute the install code.
+          It will change with every version of the installer. Instead, please
+          link to this page or check
+          <a href="how to install Composer programmatically."
+            >how to install Composer programmatically.</a
+          >
+        </p>
+        <h2>Notable Installer Options</h2>
+        <h3>--install-dir</h3>
+        <p>
+          You can install composer to a specific directory by using the
+          --install-dir option and providing a target directory. Example:
+        </p>
+        <b><p>php composer-setup.php --install-dir=bin</p></b>
+        <h3>--filename</h3>
+        <p>
+          You can specify the filename (default: composer.phar) using the
+          --filename option. Example:
+        </p>
+        <b><p>php composer-setup.php --filename=composer</p></b>
+        <h3>--version</h3>
+        <p>
+          You can install composer to a specific release by using the --version
+          option and providing a target release. Example:
+        </p>
+        <b><p>php composer-setup.php --version=1.0.0-alpha8</p></b>
+        <h3>--preview, --snapshot, --1 (EOL), --2, --2.2 (LTS)</h3>
+        <p>
+          Select a specific version channel instead of the default latest
+          stable. See "Download channels" below for more details. Example:
+        </p>
+        <b><p>php composer-setup.php --2.2</p></b>
+        <h3>--help</h3>
+        <p>
+          The installer provides more options for specific environments, use the
+          --help option to see all of them.
+        </p>
+        <h2>Download channels</h2>
+        <p>
+          By default the installer and composer self-update will download the
+          latest stable version only. You may select a different download
+          <br />channel though. <br />
+          If you would like to help test pre-release versions you can use the
+          --preview flag on either the installer or self-update. <br />
+          For snapshot builds, which are done from the latest Composer commit,
+          you can use the --snapshot flag. <br />
+          To programmatically install specific major versions you can use the
+          --1 or --2 flag. To select the latest 2.2 LTS you can use --2.2.
+        </p>
+        <h2>Maintenance policy</h2>
+        <p>
+          Bug fixes are only guaranteed to be provided for the latest feature
+          release. Long-term support (LTS) releases additionally receive
+          security <br />
+          fixes for an extended period. The maintenance-until dates below are a
+          minimum guarantee, not a hard cutoff.
+        </p>
+        <center>
+        <h3>Release line Status Maintained until(minimum)</h3>
+        </center>
+    <center>
+        <footer>
+        <p>
+          <i
+            >Composer and all content on this site are released under the
+            <a href="">MIT license.</a></i>
+        </p>
+        </footer>
+    </center>
+
+      </section>
+    </main>
+  </body>
+</html>

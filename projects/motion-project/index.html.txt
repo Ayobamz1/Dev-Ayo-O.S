@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motion Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     
+    <div class="cloud">
+        <div class="rec2"></div>
+        <div class="rec1"></div>
+        <div class="rec3"></div>
+        <img src="Images/coffe.gif" alt="" class="Coffee">
+        <div class="road"></div>
+        <div class="building"></div>
+
+        <div class="car">
+            <img src="Images/car.png" alt="">
+        </div>
+
+        <div class="tyre">
+            <img src="Images/wheel.png" alt="" class="back-tyre">
+            <img src="Images/wheel.png" alt="" class="front-tyre">
+        </div>
+
+        <div class="walking"></div>
+    </div>
+
+</body>
+</html>  

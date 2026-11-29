@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ayobami's Tech Journey</title>
+     <style>
+        a {
+            text-decoration: none;
+        }
+    </style>
+  </head>
+  <body>
+    <table width="100%" border="0" cellpadding="10" bgcolor="#1F4E79">
+      <tr>
+        <td align="center">
+          <font color="white" size="7"><b>AYOBAMI'S TECH JOURNEY</b></font
+          ><br />
+          <font color="white" size="4"
+            >Learning Technology, One Step at a Time</font
+          >
+        </td>
+      </tr>
+    </table>
+
+    <table width="100%" border="1" cellpadding="10">
+      <tr align="center">
+        <td><a href="index.html">Home</a></td>
+        <td><a href="about.html">About Me</a></td>
+        <td><a href="posts.html">Blog Posts</a></td>
+        <td><a href="html.html">HTML</a></td>
+        <td><a href="contact.html">Contact</a></td>
+      </tr>
+    </table>
+
+    <br />
+
+    <table width="90%" align="center" border="0" cellpadding="15">
+      <tr>
+        <td align="center">
+          <font size="7" color="#1F4E79"><b>Welcome to My Blog!</b></font>
+          <p>
+            Hello! My name is <b>Ayobami</b>, and this is my personal technology
+            blog. I created this website to share what I am learning about
+            computers, HTML, websites and technology.
+          </p>
+        </td>
+      </tr>
+    </table>
+
+    <br />
+
+    <table width="90%" align="center" border="1" cellpadding="15">
+      <tr>
+        <td colspan="2" align="center" bgcolor="#D6EAF8">
+          <font size="6"><b>Featured Post</b></font>
+        </td>
+      </tr>
+      <tr>
+        <td width="30%" align="center">
+          <img src="images/OIP.webp" alt="" width="100" />
+        </td>
+        <td>
+          <h2>My First Experience With HTML</h2>
+          <p><b>Posted by Ayobami</b></p>
+          <p>
+            HTML was one of the first things I learned about web development. I
+            discovered that websites are built from different elements such as
+            headings, paragraphs, links, images and tables.
+          </p>
+          <a href="html.html">Read the full post →</a>
+        </td>
+      </tr>
+    </table>
+
+    <br />
+
+    <table width="90%" align="center" border="1" cellpadding="15">
+      <tr>
+        <td colspan="3" align="center" bgcolor="#D6EAF8">
+          <font size="5"><b>Recent Posts</b></font>
+        </td>
+      </tr>
+      <tr align="center">
+        <td>
+          <h3>Why Learn Web Development?</h3>
+          <p>Discover why creating websites is a useful skill.</p>
+          <a href="post1.html">Read More</a>
+        </td>
+        <td>
+          <h3>5 Things I Learned About HTML</h3>
+          <p>Some important HTML lessons from my journey.</p>
+          <a href="post2.html">Read More</a>
+        </td>
+        <td>
+          <h3>My Goals in Technology</h3>
+          <p>The technology skills I hope to develop.</p>
+          <a href="post3.html">Read More</a>
+        </td>
+      </tr>
+    </table>
+
+    <br />
+
+    <table width="100%" border="0" cellpadding="15" bgcolor="#1F4E79">
+      <tr>
+        <td align="center">
+          <font color="white">© 2026 Ayobami's Tech Journey</font>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

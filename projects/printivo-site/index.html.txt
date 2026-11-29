@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Printivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- UPPER-BAR  -->
+    <div class="upper-bar">
+        <nav class="bar-links">
+                <a href="#">Cost Calculator</a>
+                <a href="#">Discover Stores</a>
+                <a href="#">Track Orders</a>
+        </nav>
+
+        <div class="right">
+            <div class="help">
+                <h4>Need call? Call:</h4><br>
+                <div class="tel">
+                    <a href="#">+2347069000083</a> <span class="or">or</span> 
+                    <a href="#">+2349035000505</a>
+                </div>
+            </div>
+
+            <div class="what">
+                <a href="#" class="whatsapp">
+                    <img src="Images/What'sApp.svg" alt="" class="28">
+                </a>
+            </div>
+
+                <div class="countries">
+                    <button class="country"><span><img src="Images/Nigeria.svg" alt=""></span>Nigeria</button>
+                    <button class="country"><span><img src="Images/UK.svg" alt=""></span>UK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- UPPER-BAR  -->
+
+    <!-- NAVIGATION -->
+
+    <nav class="navlinks">
+        <div class="print">
+            <img src="Images/Printivo.svg" alt="Printivo">
+        </div>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <div class="right-nav">
+        <div class="links">
+            <a href="#">All Products</a>
+            <a href="#">Become a Reseller</a>
+            <a href="#">Merch Store</a>
+            <a href="#">Marketplace</a>
+        </div>
+
+        <div class="login">
+            <a href="#" class="sign">Sign in</a>
+            <a href="#">Create Account</a>
+            <a href="#">
+                <img src="Images/Basket.svg" alt="Shopping basket">
+            </a>
+        </div>
+
+    </div>
+
+</nav>
+
+     <div class="hero">
+        <div class="hero-section">
+            <div class="text">
+                <h2>Quality Prints</h2>
+                <p>Shipped to your doorstep</p>
+                <form>
+                    <label>What would you like to print today?</label>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search for Business cards, T-shirts, Mugs, etc">
+                        <span><img src="Images/Search.svg" alt=""></span>
+                    </div>
+                </form>
+            </div>
+
+            <div class="hero-image">
+                <img src="Images/Hand.png" alt="">
+            </div>
+        </div>
+     </div>
+    <!-- NAVIGATION -->
+
+    <!-- Popular Products -->
+     <div class="products">
+        <div class="texts">
+            <h2>Popular Products</h2>
+            <a href="#">See All Products</a>
+        </div>
+
+        <div class="products-boxes">
+            <!-- TWO-SIDED  -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Two Sided.jpg" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Two-Sided Business cards</h3>
+                    <p>starting at</p>
+                    <h2>₦15,100 <span>per 100</span></h2>
+                    <a href="#">Browse Two Sided Bu...</a>
+                 </div>
+            </div>
+            <!-- TWO-SIDED  -->
+
+            <!-- ROUND STICKERS -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Round Stickers.png" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Round Stickers (3.5" Diameter)</h3>
+                    <p>starting at</p>
+                    <h2>₦17,000 <span>per 100</span></h2>
+                    <a href="#">Browse Round Sticke...</a>
+                 </div>
+            </div>
+             <!-- ROUND STICKERS -->
+
+            <!-- SIMPLE MUGS  -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Two Sided.jpg" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Simple Mugs</h3>
+                    <p>starting at</p>
+                    <h2>₦47,400 <span>per 10</span></h2>
+                    <a href="#">Browse Simple Mugs</a>
+                 </div>
+            </div>
+            <!-- SIMPLE MUGS  -->
+
+            <!-- POSTCARDS -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Postcards.jpg" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Postcards (A6)</h3>
+                    <p>starting at</p>
+                    <h2>₦22,300 <span>per 50</span></h2>
+                    <a href="#">Browse Postcards (A...</a>
+                 </div>
+            </div>
+            <!-- POSTCARDS -->
+
+            <!-- ROLL UP BANNER  -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Roll Up Banner.png" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Roll Up Banner (Big Case)</h3>
+                    <p>starting at</p>
+                    <h2>₦68,500 <span>per 1</span></h2>
+                    <a href="#">Browse Roll Up Bann...</a>
+                 </div>
+            </div>
+            <!-- ROLL UP BANNER  -->
+
+            <!-- A2 POSTER -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/A2 Poster.jpg" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>A2 Posters</h3>
+                    <p>starting at</p>
+                    <h2>₦58,100 <span>per 1</span></h2>
+                    <a href="#">Browse A2 Posters</a>
+                 </div>
+            </div>
+            <!-- A2 POSTER -->
+
+            <!-- TRIFOLD BROCHURES -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Trifold Brochures.png" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Trifold Brochures</h3>
+                    <p>starting at</p>
+                    <h2>₦147,500 <span>per 100</span></h2>
+                    <a href="#">Browse Trifold Broc...</a>
+                 </div>
+            </div>
+            <!-- TRIFOLD BROCHURES -->
+
+            <!-- LANDSCAPE ID CARDS  -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Landscape ID Cards.png" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Landscape ID Cards</h3>
+                    <p>starting at</p>
+                    <h2>₦14,500 <span>per 1</span></h2>
+                    <a href="#">Browse Landscape ID...</a>
+                 </div>
+            </div>
+            <!-- LANDSCAPE ID CARDS  -->
+
+            <!-- OFF WHITE SHIRT  -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Off White Shirt.png" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Off White T-Shirt</h3>
+                    <p>starting at</p>
+                    <h2>₦7,000 <span>per 1</span></h2>
+                    <a href="#">Browse White T-...</a>
+                 </div>
+            </div>
+            <!-- OFF WHITE SHIRT  -->
+
+            <!-- A4 BRANDED -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/A4 Branded.png" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>A4 Branded Paper Bags</h3>
+                    <p>starting at</p>
+                    <h2>₦140,000 <span>per 100</span></h2>
+                    <a href="#">Browse Branded P...</a>
+                 </div>
+            </div>
+            <!-- A4 BRANDED -->
+
+            <!-- A4 COURIER BAGS -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/A4 Courier Bags.jpg" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>A4 Courier Bags</h3>
+                    <p>starting at</p>
+                    <h2>₦32,500 <span>per 100</span></h2>
+                    <a href="#">Browse Courier B...</a>
+                 </div>
+            <!-- A4 COURIER BAGS -->
+            </div>
+        </div>
+     </div>
+    <!-- Popular Products -->
+
+    <!-- Popular Categories -->
+    <div class="products">
+        <div class="texts">
+            <h2>Popular Products</h2>
+            <a href="#">See All Products</a>
+        </div>
+
+        <div class="products-boxes">
+            <!-- TWO-SIDED  -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Greeting Cards.png" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Greeting Cards</h3>
+                    <p>starting at</p>
+                    <h2>₦29,800 <span>per 50</span></h2>
+                    <a href="#">Browse Greeting Car...</a>
+                 </div>
+            </div>
+
+            <!-- TWO-SIDED  -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/A5 Flyers.jpg" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>A5 Flyers (Single Sided)</h3>
+                    <p>starting at</p>
+                    <h2>₦25,800 <span>per 100</span></h2>
+                    <a href="#">Browse A5 Flyers (S...</a>
+                 </div>
+            </div>
+
+            <!-- TWO-SIDED  -->
+            <div class="boxes">
+                <div class="image-container">
+                    <img src="Images/Stickers.png" alt="">
+                </div>
+                 <div class="sub">
+                    <h3>Stickers</h3>
+                    <p>starting at</p>
+                    <h2>₦5,400 <span>per 75</span></h2>
+                    <a href="#">Browse Stickers</a>
+                 </div>
+            </div>
+        </div>
+     </div>
+    <!-- Popular Categories -->
+
+    <!-- NIGERIA  -->  
+     <section class="nigeria">
+        <div class="text">
+            <div class="crown">
+                Nigeria’s No. 1 online print shop 👑
+            </div>
+            <div class="par">
+                Our print services and solutions are trusted by these brands and <br> over 15,000 other businesses in Nigeria.
+            </div>
+        </div>
+
+        <div class="image">
+            <img src="Images/Prin. Images.png" alt="">
+        </div>
+     </section>
+    <!-- NIGERIA  -->
+
+    <!-- CUSTOMERS -->
+     <section class="customer">
+        <div class="text">
+            <h2>What Customers Say About Us 🙌🏾</h2>
+        </div>
+        <div class="boxes">
+            <div class="box">
+                <div class="img">
+                    <img src="Images/Twitter Blue.svg" alt="" width="15px">
+                </div>
+                <div class="texts">
+                    <div class="head">
+                        Amina Ebele <a href="#">@DeliciousAmina</a>
+                    </div>
+                    <div class="detail">
+                        I am now the unofficial <a href="#">@Printivo</a> ambassador. What these guys just pulled to ensure I got my menu cards today is stunning!
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="img">
+                    <img src="Images/Twitter Blue.svg" alt="" width="15px">
+                </div>
+                <div class="texts">
+                    <div class="head">
+                        Oluwatosin <a href="#"> @tosingirlfx</a>
+                    </div>
+                    <div class="detail">
+                        <a href="#">@Printivo</a> delivered my mugs in 24hrs. Thank you so much! It's nice doing business with you. More to come.
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="img">
+                    <img src="Images/Twitter Blue.svg" alt="" width="15px">
+                </div>
+                <div class="texts">
+                    <div class="head">
+                       Oluwatosin <a href="#"> @olgablark</a>
+                    </div>
+                    <div class="detail">
+                       These guys <a href="#">@Printivo</a> are really awesome and affordable. Excellent customer service and delivery too. Thank you.
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+    <!-- CUSTOMERS -->
+
+    <!-- COUNT  -->
+        <section class="count">
+        <div class="text">
+            <h2>You can count on us for:</h2>
+        </div>
+        <div class="boxes">
+            <div class="box">
+                <div class="img">
+                    <img src="Images/Fast Image.svg" alt="">
+                </div>
+                <div class="texts">
+                    <div class="head">
+                       Fast Turnaround Within Days
+                    </div>
+                    <div class="detail">
+                        Your order gets to you within 3-7 working days via DHL or our very own Printivo Direct.
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="img">
+                    <img src="Images/100.svg" alt="">
+                </div>
+                <div class="texts">
+                    <div class="head">
+                        100% Top Quality</a>
+                    </div>
+                    <div class="detail">
+                        Only the finest materials, machines and people will be involved in fulfilling your order.
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="img">
+                    <img src="Images/Affordable image.svg" alt="">
+                </div>
+                <div class="texts">
+                    <div class="head">
+                       Affordable Services
+                    </div>
+                    <div class="detail">
+                       All products are adequately priced to ensure you get value for your money at all times.
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+     <!-- COUNT  -->
+
+     <!-- AMAZING -->
+        <section class="amazing">
+        <div class="text">
+            <h2>Our amazing work got noticed by:</h2>
+        </div>
+
+        <div class="flex">
+            <div class="patner">
+                <img src="Images/texhcrunch.svg" alt="" width="200px">
+                <a href="#">Read the article here</a>
+            </div>
+                    <div class="patner">
+                <img src="Images/forbes.svg" alt="" width="100px">
+                <a href="#">Read the article here</a>
+            </div>
+                    <div class="patner">
+                <img src="Images/techpoint.png" alt="" width="110px">
+                <a href="#">Read the article here</a>
+            </div>
+                    <div class="patner">
+                <img src="Images/techcabal.svg" alt="" width="130px">
+                <a href="#">Read the article here</a>
+            </div>
+                    <div class="patner">
+                <img src="Images/cnn.svg" alt="" width="60px">
+                <a href="#">Read the article here</a>
+            </div>
+        </div>
+     </section>
+     <!-- AMAZING  -->
+
+     <!-- FOOTER -->
+      <footer>
+        <div class="footer-column">
+            <div class="column">
+                <h4>Printivo</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Printivo Promise</a></li>
+                    <li><a href="#">Printivo Blog</a></li>
+                    <li><a href="#">Career</a></li>
+                </ul>  
+            </div>
+                        
+            <div class="column">
+                <h4>Help and Information</h4>
+                <ul>
+                    <li><a href="#">Paper Quality</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                    <li><a href="#">Font Licenses</a></li>
+                    <li><a href="#">Shipping and Delivery</a></li>
+                </ul>  
+            </div>
+
+            <div class="column">
+                <h4>Make Money</h4>
+                <ul>
+                    <li><a href="#">Refer a friend & earn N1,000</a></li>
+                    <li><a href="#">Become a Reseller</a></li>
+                    <li><a href="#">Sell your Designs</a></li>
+                    <li><a href="#">Merch Store</a></li>
+                </ul>  
+            </div>
+
+            <div class="column">
+                <div class="boxes">
+                    <div class="box">
+                        <h4>Follow Us</h4>
+                        <div class="image1">
+                            <img src="Images/Facebook.svg" alt="">
+                            <img src="Images/Twitter.svg" alt="">
+                            <img src="Images/Linkedin.svg" alt="">
+                            <img src="Images/Instagram.svg" alt="">
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <h4>Accepted Payments</h4>
+                        <div class="image2">
+                            <img src="Images/visa.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <h4>Delivery</h4>
+                        <div class="image3">
+                            <img src="Images/DHL.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </footer>
+     <!-- FOOTER -->
+
+        <div class="copyright">
+            <div class="text">
+                <h3>Copyright © 2023 Printivo. All rights reserved.</h3>
+            </div>
+        </div>
+    
+</body>
+</html>

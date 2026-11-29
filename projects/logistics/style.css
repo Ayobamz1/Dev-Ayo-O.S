@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* padding: 20px 100px; */
+    font-family: 'Open sans';
+    /* height: 100vh; */
+    /* max-width: 100vw; */
+}
+
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.568), rgba(0, 0, 0, 0.5)), url(Images/ship.png);
+    /* background-position: center; */
+    background-color: #000;
+    background-size: cover;
+    object-fit: cover;
+    background-repeat: no-repeat;
+    padding: 40px 100px;
+    height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 20px;
+    background: #4c6f6d7e;
+    backdrop-filter: blur(20px);
+    border-radius: 50px;
+    color: #ffff;
+    gap: 500px;
+}
+nav h3 {
+    color: #FD7D46;
+}
+li {
+    list-style: none;
+    display: inline;
+}
+
+li a {
+    text-decoration: none;
+    color: #fff;
+    margin-left: 20px;
+    padding-bottom: 10px;
+
+    &:hover {
+        border-bottom: 1px solid #fff;
+    }
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: #fff;
+    background-color: #FD7D46;
+    border-radius: 50px;
+    padding: 8px 10px;
+    transition: .2s;
+
+    &:hover {
+        background-color: transparent;
+    }
+}
+
+.header-texts {
+    text-align: center;
+    padding: 200px 400px;
+}
+
+.header-texts h1 {
+    color: #fff;
+    font-size: 70px;
+    font-weight: 650;
+    letter-spacing: 2px;
+}
+
+.header-texts p {
+    font-size: 30px;
+    color: #fff;
+    padding-bottom: 50px;
+}
+
+.header-texts .header1 {
+    text-decoration: none;
+    color: #fff;
+    background-color: #FD7D46;
+    border-radius: 50px;
+    padding: 10px 20px;
+    margin-right: 50px;
+    transition: .4s;
+
+    &:hover {
+        background-color: transparent;
+        border: 2px solid #fff;
+    }
+}
+
+.header-texts .header2 {
+    text-decoration: none;
+    color: #fff;
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    padding: 10px 20px;
+    /* margin-right: 50px; */
+    transition: .4s;
+
+    &:hover {
+        background-color: #FD7D46;
+        border: none;
+    }
+}
+
+.hero-section {
+    background-color: #fff;
+    padding: 50px 100px;
+    text-align: center;
+}
+
+.line1 {
+    background: #000;
+    width: 200px;
+    height: 3px;
+    display: flex;
+    position: relative;
+    top: 50px;
+    left: 450px;
+}
+
+.line2 {
+    background: #000;
+    width: 200px;
+    height: 3px;
+    display: flex;
+    position: relative;
+    bottom: 35px;
+    left: 1050px;
+}
+
+.hero-section h2 {
+    font-size: 60px;
+    font-weight: 400;
+}
+
+.hero-section p {
+    font-size: 30px;
+}
+
+.hero-images {
+    /* margin: 100px; */
+    padding: 20px 100px;
+    display: flex;
+    grid-gap: 50px;
+}
+
+.grid {
+    display: grid;
+    justify-content: center;
+    margin: auto;
+    /* grid-gap: 1px; */
+    grid-template-columns: repeat(3, 450px);
+    padding-bottom: 20px;
+}
+
+.grid img {
+    border-radius: 20px;
+    width: 32rem;
+    height: 30rem;
+    object-fit: cover;
+}
+
+.grid .site img {
+    width: 20rem;
+    display: flex;
+    margin-right:  10px;
+    margin-left:  100px;
+    justify-content: center;
+}
+
+.airplane h3 {
+    position: absolute;
+    bottom: -700px;
+    left: 300px;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.site h3 {
+    position: absolute;
+    bottom: -700px;
+    left: 850px;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.truck h3 {
+    position: absolute;
+    bottom: -700px;
+    left: 1200px;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 400;
+}

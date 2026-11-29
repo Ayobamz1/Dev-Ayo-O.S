@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Where to buy - Apple (NG)</title>
+<link rel="stylesheet" href="apple.css">
+</head>
+<body>
+
+<div class="nav">
+    <div class="nav-box">
+        <a href="#">
+            <img src="Images/Apple Logo.svg" alt="">
+        </a>
+        <ul>
+            <li><a href="#">Mac</a></li>
+            <li><a href="#">iPad</a></li>
+            <li><a href="#">iPhone</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Where to Buy</a></li>
+        </ul>
+        <a href="#">
+            <img src="Images/Search Logo.svg" alt="">
+        </a>
+    </div>
+</div>
+
+<div class="top">
+    <div class="box">
+        <h1>Where to buy</h1>
+        <h3>Buy from an Apple reseller near you.</h3>
+        <div class="tabs">
+            <div class="tab selected">
+                <img src="images/Macbook.png" alt="Mac">
+                <p>Mac</p>
+            </div>
+            <div class="tab">
+                <img src="images/iPad.png" alt="iPad">
+                <p>iPad</p>
+            </div>
+            <div class="tab">
+                <img src="images/IPhone.png" alt="iPhone">
+                <p>iPhone</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="grey-part">
+    <div class="box">
+        <h2>Mac availability in Nigeria</h2>
+        <p class="small-text">Apple resellers may have other Mac computers and displays available.</p>
+        <div class="products">
+            <div class="product">
+                <img src="images/Neo.png" alt="MacBook Neo">
+                <div class="button">
+                    <div class="products-btn1"></div>
+                    <div class="products-btn2"></div>
+                    <div class="products-btn3"></div>
+                    <div class="products-btn4"></div>
+                </div>
+                <p class="new">New</p>
+                <h3>MacBook Neo</h3>
+                <h4>A18 Pro chip</h4>
+                <p>The magic of Mac at a surprising price.</p>
+            </div>
+            <div class="product">
+                <img src="images/Air 13 an 15.png" alt="MacBook Air">        
+                <div class="button">
+                    <div class="products-btn1"></div>
+                    <div class="products-btn2"></div>
+                    <div class="products-btn3"></div>
+                    <div class="products-btn4"></div>
+                </div>
+                <p class="new">New</p>
+                <h3>MacBook Air 13" and 15"</h3>
+                <h4>M5 chip</h4>
+                <p>Thin. Fast. Powerful and portable.</p>
+            </div>
+            <div class="product">
+                <img src="images/Pro 14 and 16.png" alt="MacBook Pro">                
+                <div class="button">
+                    <div class="products-btn4"></div>
+                    <div class="products-btn1"></div>
+                </div>
+                <p class="new">New</p>
+                <h3>MacBook Pro 14" and 16"</h3>
+                <h4>M5, M5 Pro, or M5 Max chip</h4>
+                <p>The most advanced Mac laptops for demanding tasks.</p>
+            </div>
+            <div class="product">
+                <img src="images/imac.png" alt="iMac">
+                <div class="button">
+                    <div class="products-btn1"></div>
+                    <div class="products-btn2"></div>
+                    <div class="products-btn3"></div>
+                    <div class="products-btn4"></div>
+                    <div class="products-btn1"></div>
+                    <div class="products-btn2"></div>
+                </div>
+                <p class="new">New</p>
+                <h3>iMac</h3>
+                <h4>M4 chip</h4>
+                <p>A stunning all-in-one desktop for creativity and productivity.</p>
+            </div>
+            <div class="product">
+                <img src="images/Mac mini.png" alt="iMac" class="space">
+                <span></span>
+                <h3>iMac</h3>
+                <h4>M4 chip</h4>
+                <p>A stunning all-in-one desktop for creativity and productivity.</p>
+            </div>
+            <div class="product">
+                <img src="images/Mac Studio.png" alt="iMac" class="space">
+                <span></span>
+                <h3>Mac mini</h3>
+                <h4>M4 or M4 Pro chip</h4>
+                <p>The mini-est, most affordable Mac with mighty performance..</p>
+            </div>
+            <div class="product">
+                <img src="images/Mac Pro.png" alt="iMac" class="space">
+                <span></span>
+                <h3>Mac Studio</h3>
+                <h4>M4 Max or M3 Ultra chip</h4>
+                <p>Powerful performance and extensive connectivity for pro workflows.</p>
+            </div>
+            <div class="product">
+                <img src="images/Studio.png" alt="iMac" class="spa">
+                <span></span>
+                <p class="new">New</p>
+                <h3>iMac</h3>
+                <h4>M4 chip</h4>
+                <p>A stunning all-in-one desktop for creativity and productivity.</p>
+            </div>
+            <div class="product">
+                <img src="images/XDR.png" alt="iMac" class="spa">
+                <span></span>
+                <p class="new">New</p>
+                <h3>iMac</h3>
+                <h4>M4 chip</h4>
+                <p>A stunning all-in-one desktop for creativity and productivity.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="box resellers">
+    <h2>Apple resellers in Nigeria</h2>
+    <div class="reseller-row">
+        <div class="reseller">
+            <img src="images/iStore.png" alt="iStore">
+            <div class="reseller-text">
+                <h3>iStore</h3>
+                <a href="#">Buy</a>
+            </div>
+        </div>
+        <div class="reseller">
+            <img src="images/iConnect.png" alt="iConnect">
+            <div class="reseller-text">
+                <h3>iConnect</h3>
+                <a href="#">Buy</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="box near-you">
+    <h2>There's a reseller near you</h2>
+    <p>Buy your devices from your nearest Apple Authorized Reseller.</p>
+    <a href="#" class="find-button">Find a reseller</a>
+</div>
+
+<div class="footer">
+    <div class="footer-box">
+        <p class="note">Products may not be available in all areas. Check with local resellers for availability.</p>
+        <hr>
+        <p class="note"><img src="Images/download (14).svg" alt=""> > Where to buy</p>
+        <div class="footer-row">
+            <div class="footer-column">
+                <h5>Explore</h5>
+                <p>Mac</p>
+                <p>iPad</p>
+                <p>iPhone</p>
+            </div>
+            <div class="footer-column">
+                <h5>Account</h5>
+                <p>Manage Your Apple Account</p>
+                <p>iCloud.com</p>
+            </div>
+            <div class="footer-column">
+                <h5>Apple Values</h5>
+                <p>Privacy</p>
+            </div>
+            <div class="footer-column">
+                <h5>About Apple</h5>
+                <p>Newsroom</p>
+                <p>Apple Leadership</p>
+                <p>Career Opportunities</p>
+                <p>Investors</p>
+                <p>Ethics & Compliance</p>
+            </div>
+        </div>
+        <p class="note"><a href="#">Find a retailer</a> near you.</p>
+        <hr>
+        <div class="bottom-row">
+            <p class="note">Copyright © 2026 Apple Inc. All rights reserved. Terms of Use | Site Map</p>
+            <p class="note">Nigeria</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
