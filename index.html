@@ -12,15 +12,13 @@
     />
   </head>
   <body>
-    <!-- Hidden CSS State Engine
-         ONE group of radio buttons = ONE place that remembers what the
-         computer is doing right now. Only one can be ON at a time:
-           sys-lock    -> lock screen (the starting state)
-           sys-signin  -> password screen
-           sys-desktop -> desktop
-           sys-start   -> desktop with the Start menu open
-           sys-off     -> shut down (black screen)  -->
-    <input type="radio" name="system" id="sys-lock" class="state-toggle" checked />
+    <input
+      type="radio"
+      name="system"
+      id="sys-lock"
+      class="state-toggle"
+      checked
+    />
     <input type="radio" name="system" id="sys-signin" class="state-toggle" />
     <input type="radio" name="system" id="sys-desktop" class="state-toggle" />
     <input type="radio" name="system" id="sys-start" class="state-toggle" />
@@ -29,51 +27,128 @@
     <!-- SETTINGS SWITCH: ticked = animations ON (default). Un-tick it = animations OFF -->
     <input type="checkbox" id="anim-on" class="state-toggle" checked />
 
-
-    <!-- WINDOW STATES
-         Every window has 4 hidden radio buttons (its 4 states):
-           closed / open / min (minimized) / max (maximized)
-         Only ONE of the 4 can be ticked at a time.
-         "checked" = the one that starts ticked (closed).
-         They must stay up here, BEFORE the desktop, because the CSS rules
-         use "~" which can only look at things that come AFTER the radio. -->
     <!-- About Me -->
-    <input type="radio" name="about" id="about-closed" class="state-toggle" checked />
+    <input
+      type="radio"
+      name="about"
+      id="about-closed"
+      class="state-toggle"
+      checked
+    />
     <input type="radio" name="about" id="about-open" class="state-toggle" />
     <input type="radio" name="about" id="about-min" class="state-toggle" />
     <input type="radio" name="about" id="about-max" class="state-toggle" />
+
     <!-- Projects -->
-    <input type="radio" name="projects" id="projects-closed" class="state-toggle" checked />
-    <input type="radio" name="projects" id="projects-open" class="state-toggle" />
-    <input type="radio" name="projects" id="projects-min" class="state-toggle" />
-    <input type="radio" name="projects" id="projects-max" class="state-toggle" />
+    <input
+      type="radio"
+      name="projects"
+      id="projects-closed"
+      class="state-toggle"
+      checked
+    />
+    <input
+      type="radio"
+      name="projects"
+      id="projects-open"
+      class="state-toggle"
+    />
+    <input
+      type="radio"
+      name="projects"
+      id="projects-min"
+      class="state-toggle"
+    />
+    <input
+      type="radio"
+      name="projects"
+      id="projects-max"
+      class="state-toggle"
+    />
+
     <!-- Skills -->
-    <input type="radio" name="skills" id="skills-closed" class="state-toggle" checked />
+    <input
+      type="radio"
+      name="skills"
+      id="skills-closed"
+      class="state-toggle"
+      checked
+    />
     <input type="radio" name="skills" id="skills-open" class="state-toggle" />
     <input type="radio" name="skills" id="skills-min" class="state-toggle" />
     <input type="radio" name="skills" id="skills-max" class="state-toggle" />
+
     <!-- Resume -->
-    <input type="radio" name="resume" id="resume-closed" class="state-toggle" checked />
+    <input
+      type="radio"
+      name="resume"
+      id="resume-closed"
+      class="state-toggle"
+      checked
+    />
     <input type="radio" name="resume" id="resume-open" class="state-toggle" />
     <input type="radio" name="resume" id="resume-min" class="state-toggle" />
     <input type="radio" name="resume" id="resume-max" class="state-toggle" />
+
     <!-- Contact -->
-    <input type="radio" name="contact" id="contact-closed" class="state-toggle" checked />
+    <input
+      type="radio"
+      name="contact"
+      id="contact-closed"
+      class="state-toggle"
+      checked
+    />
     <input type="radio" name="contact" id="contact-open" class="state-toggle" />
     <input type="radio" name="contact" id="contact-min" class="state-toggle" />
     <input type="radio" name="contact" id="contact-max" class="state-toggle" />
+
     <!-- Notepad -->
-    <input type="radio" name="notepad" id="notepad-closed" class="state-toggle" checked />
+    <input
+      type="radio"
+      name="notepad"
+      id="notepad-closed"
+      class="state-toggle"
+      checked
+    />
     <input type="radio" name="notepad" id="notepad-open" class="state-toggle" />
     <input type="radio" name="notepad" id="notepad-min" class="state-toggle" />
     <input type="radio" name="notepad" id="notepad-max" class="state-toggle" />
+
     <!-- Settings -->
-    <input type="radio" name="settings" id="settings-closed" class="state-toggle" checked />
-    <input type="radio" name="settings" id="settings-open" class="state-toggle" />
-    <input type="radio" name="settings" id="settings-min" class="state-toggle" />
-    <input type="radio" name="settings" id="settings-max" class="state-toggle" />
+    <input
+      type="radio"
+      name="settings"
+      id="settings-closed"
+      class="state-toggle"
+      checked
+    />
+    <input
+      type="radio"
+      name="settings"
+      id="settings-open"
+      class="state-toggle"
+    />
+    <input
+      type="radio"
+      name="settings"
+      id="settings-min"
+      class="state-toggle"
+    />
+    <input
+      type="radio"
+      name="settings"
+      id="settings-max"
+      class="state-toggle"
+    />
+
     <!-- Recycle Bin -->
-    <input type="radio" name="bin" id="bin-closed" class="state-toggle" checked />
+    <input
+      type="radio"
+      name="bin"
+      id="bin-closed"
+      class="state-toggle"
+      checked
+    />
     <input type="radio" name="bin" id="bin-open" class="state-toggle" />
     <input type="radio" name="bin" id="bin-min" class="state-toggle" />
     <input type="radio" name="bin" id="bin-max" class="state-toggle" />
@@ -112,12 +187,6 @@
 
     <!-- Content Layer 3: Completed Desktop View -->
     <div class="desktop-screen">
-      <!-- ========== DESKTOP ICONS (left side) ==========
-           Every icon is ONE box (.desktop-icon) holding:
-             1) an SVG picture   2) a text label
-           To add a new icon later, copy one whole box and change
-           the colour class, the SVG shape and the name.
-      -->
       <div class="desktop-icons">
         <!-- About Me -->
         <label for="about-open" class="desktop-icon icon-blue">
@@ -197,44 +266,47 @@
         </label>
       </div>
 
-
-      <!-- ========== WINDOWS (all start closed) ========== -->
-
-      <!-- ===================== HOW TO MAKE A NEW WINDOW =====================
-           Say your new app is called "maps".
-           1. At the top of this file (WINDOW STATES), copy the 4 radio
-              buttons of "about" and change "about" to "maps" everywhere.
-           2. Copy one whole <div class="window win-about"> ... </div> block below.
-              Change "about" to "maps" in the class and in every for="" (lines
-              marked "change name"). Then change the title and the content.
-           3. In style.css, copy the "About Me window" block in the
-              WINDOW STATES section and change "about" to "maps".
-           4. Add the window's position and size in style.css
-              (copy the .win-about line and rename it .win-maps).
-           5. Make a desktop icon: <label for="maps-open" ...>
-           ==================================================================== -->
-
       <!-- ---------- ABOUT ME WINDOW ---------- -->
       <div class="window win-about">
         <div class="title-bar">
           <span class="title-text">About Me</span>
           <div class="title-buttons">
-            <label for="about-min" class="win-btn btn-min" title="Minimize"></label> <!-- change name -->
-            <label for="about-max" class="win-btn btn-max" title="Maximize"></label> <!-- change name -->
-            <label for="about-open" class="win-btn btn-restore" title="Restore"></label> <!-- change name -->
-            <label for="about-closed" class="win-btn btn-close" title="Close"></label> <!-- change name -->
+            <label
+              for="about-min"
+              class="win-btn btn-min"
+              title="Minimize"
+            ></label>
+            <label
+              for="about-max"
+              class="win-btn btn-max"
+              title="Maximize"
+            ></label>
+            <label
+              for="about-open"
+              class="win-btn btn-restore"
+              title="Restore"
+            ></label>
+            <label
+              for="about-closed"
+              class="win-btn btn-close"
+              title="Close"
+            ></label>
           </div>
         </div>
 
         <!-- ABOUT ME: change the name, role and text below to your own -->
         <div class="window-body about">
-          <img src="images/The user-image.jpg" alt="Ayobami" class="about-avatar" />
+          <img
+            src="images/The user-image.jpg"
+            alt="Ayobami"
+            class="about-avatar"
+          />
           <h2 class="about-name">Ayobami</h2>
           <p class="about-role">Front-End Developer (Student)</p>
           <p class="about-bio">
-            I just finished Level 1 at SQI College of ICT. I love turning ideas into
-            websites with HTML and CSS. This whole operating system is built with no
-            JavaScript at all.
+            I just finished Level 1 at SQI College of ICT. I love turning ideas
+            into websites with HTML and CSS. This whole operating system is
+            built with no JavaScript at all.
           </p>
           <div class="about-tags">
             <span>SQI College of ICT</span>
@@ -253,74 +325,116 @@
         <div class="title-bar">
           <span class="title-text">Projects</span>
           <div class="title-buttons">
-            <label for="projects-min" class="win-btn btn-min" title="Minimize"></label>
-            <label for="projects-max" class="win-btn btn-max" title="Maximize"></label>
-            <label for="projects-open" class="win-btn btn-restore" title="Restore"></label>
-            <label for="projects-closed" class="win-btn btn-close" title="Close"></label>
+            <label
+              for="projects-min"
+              class="win-btn btn-min"
+              title="Minimize"
+            ></label>
+            <label
+              for="projects-max"
+              class="win-btn btn-max"
+              title="Maximize"
+            ></label>
+            <label
+              for="projects-open"
+              class="win-btn btn-restore"
+              title="Restore"
+            ></label>
+            <label
+              for="projects-closed"
+              class="win-btn btn-close"
+              title="Close"
+            ></label>
           </div>
         </div>
 
         <div class="explorer">
-          <!-- ===================== YOUR 30 PROJECT FOLDERS =====================
-               Each project below already has an empty "slot".
-               To fill a slot, put your real files in the folder shown here
-               (replace the placeholder index.html and style.css):
-
-               A Static Website             -> projects/a-static-website/
-               AI Management                -> projects/ai-management/
-               Apple Site                   -> projects/apple-site/
-               Ayobami_Tech_Blog_HTML       -> projects/ayobami-tech-blog-html/
-               Bank Logos                   -> projects/bank-logos/
-               Instagram Page               -> projects/instagram-page/
-               Intro. Assignment            -> projects/intro-assignment/
-               Logistics                    -> projects/logistics/
-               Ludo Board                   -> projects/ludo-board/
-               LUDO DESIGN                  -> projects/ludo-design/
-               Motion Project               -> projects/motion-project/
-               Movie Website                -> projects/movie-website/
-               Multimedia                   -> projects/multimedia/
-               Palmpay                      -> projects/palmpay/
-               Printivo Site                -> projects/printivo-site/
-               SLA Site                     -> projects/sla-site/
-               Solar System                 -> projects/solar-system/
-               Thoughtbot Blog Website      -> projects/thoughtbot-blog-website/
-               Tourism                      -> projects/tourism/
-               Web.Dev                      -> projects/web-dev/
-               Project 21 ... Project 30    -> projects/project-21/ ... projects/project-30/
-                                              (spare slots: rename them or delete them)
-
-               Then update the two helper files for that project:
-                 projects/NAME/index.html.txt   (a COPY of your index.html)
-                 downloads/NAME.zip             (a zip of the project folder)
-
-               To RENAME a spare slot, change its name in 3 places in this file
-               (search for "Project 21"): the folder icon, the path bar and the title="".
-               To DELETE a slot, remove its 3 pieces from this file (the radio,
-               the folder icon and the project page) and its rule in style.css.
-               ==================================================================== -->
-
           <!-- THING 1: one radio button per project. It remembers which folder is open. -->
-          <input type="radio" name="folder" id="folder-home" class="state-toggle" checked />
-          <!-- <input type="radio" name="folder" id="folder-a-static-website" class="state-toggle" /> -->
-          <input type="radio" name="folder" id="folder-ai-management" class="state-toggle" />
-          <input type="radio" name="folder" id="folder-apple-site" class="state-toggle" />
-          <!-- <input type="radio" name="folder" id="folder-ayobami-tech-blog-html" class="state-toggle" /> -->
-          <!-- <input type="radio" name="folder" id="folder-bank-logos" class="state-toggle" /> -->
-          <input type="radio" name="folder" id="folder-instagram-page" class="state-toggle" />
-          <!-- <input type="radio" name="folder" id="folder-intro-assignment" class="state-toggle" /> -->
-          <input type="radio" name="folder" id="folder-logistics" class="state-toggle" />
-          <!-- <input type="radio" name="folder" id="folder-ludo-board" class="state-toggle" /> -->
-          <input type="radio" name="folder" id="folder-ludo-design" class="state-toggle" />
-          <input type="radio" name="folder" id="folder-motion-project" class="state-toggle" />
-          <input type="radio" name="folder" id="folder-movie-website" class="state-toggle" />
-          <!-- <input type="radio" name="folder" id="folder-multimedia" class="state-toggle" /> -->
-          <input type="radio" name="folder" id="folder-palmpay" class="state-toggle" />
-          <input type="radio" name="folder" id="folder-printivo-site" class="state-toggle" />
-          <input type="radio" name="folder" id="folder-sla-site" class="state-toggle" />
-          <input type="radio" name="folder" id="folder-solar-system" class="state-toggle" />
-          <!-- <input type="radio" name="folder" id="folder-thoughtbot-blog-website" class="state-toggle" /> -->
-          <input type="radio" name="folder" id="folder-tourism" class="state-toggle" />
-          <input type="radio" name="folder" id="folder-web-dev" class="state-toggle" />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-home"
+            class="state-toggle"
+            checked
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-ai-management"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-apple-site"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-instagram-page"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-logistics"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-ludo-design"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-motion-project"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-movie-website"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-palmpay"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-printivo-site"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-sla-site"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-solar-system"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-tourism"
+            class="state-toggle"
+          />
+          <input
+            type="radio"
+            name="folder"
+            id="folder-web-dev"
+            class="state-toggle"
+          />
           <!-- ADD A NEW PROJECT RADIO ABOVE THIS LINE -->
 
           <!-- ---------- HOME VIEW: the folder icons ---------- -->
@@ -333,225 +447,195 @@
               <div class="path">
                 <span>Projects</span>
               </div>
-              <a href="downloads/all-projects.zip" download class="bar-btn" title="Download every project as one zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/all-projects.zip"
+                download
+                class="bar-btn"
+                title="Download every project as one zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download all</span>
               </a>
             </div>
 
             <div class="folders">
-              <!-- THING 2: one folder icon per project. Clicking it selects its radio. -->
-            <!-- <label for="folder-a-static-website" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>A Static Website</span>
-            </label> -->
-            <label for="folder-ai-management" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>AI Management</span>
-            </label>
-            <label for="folder-apple-site" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Apple Site</span>
-            </label>
-            <!-- <label for="folder-ayobami-tech-blog-html" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Ayobami_Tech_Blog_HTML</span>
-            </label> -->
-            <!-- <label for="folder-bank-logos" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Bank Logos</span>
-            </label> -->
-            <label for="folder-instagram-page" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Instagram Page</span>
-            </label>
-            <!-- <label for="folder-intro-assignment" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Intro. Assignment</span>
-            </label> -->
-            <label for="folder-logistics" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Logistics</span>
-            </label>
-            <!-- <label for="folder-ludo-board" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Ludo Board</span>
-            </label> -->
-            <label for="folder-ludo-design" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>LUDO DESIGN</span>
-            </label>
-            <label for="folder-motion-project" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Motion Project</span>
-            </label>
-            <label for="folder-movie-website" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Movie Website</span>
-            </label>
-            <!-- <label for="folder-multimedia" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Multimedia</span>
-            </label> -->
-            <label for="folder-palmpay" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Palmpay</span>
-            </label>
-            <label for="folder-printivo-site" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Printivo Site</span>
-            </label>
-            <label for="folder-sla-site" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>SLA Site</span>
-            </label>
-            <label for="folder-solar-system" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Solar System</span>
-            </label>
-            <!-- <label for="folder-thoughtbot-blog-website" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Thoughtbot Blog Website</span>
-            </label> -->
-            <label for="folder-tourism" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Tourism</span>
-            </label>
-            <label for="folder-web-dev" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Web.Dev</span>
-            </label>
-            <!-- <label for="folder-project-21" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 21</span>
-            </label> -->
-            <!-- <label for="folder-project-22" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 22</span>
-            </label> -->
-            <!-- <label for="folder-project-23" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 23</span>
-            </label> -->
-            <!-- <label for="folder-project-24" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 24</span>
-            </label> -->
-            <!-- <label for="folder-project-25" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 25</span>
-            </label> -->
-            <!-- <label for="folder-project-26" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 26</span>
-            </label> -->
-            <!-- <label for="folder-project-27" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 27</span>
-            </label> -->
-            <!-- <label for="folder-project-28" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 28</span>
-            </label>
-            <label for="folder-project-29" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 29</span>
-            </label>
-            <label for="folder-project-30" class="folder">
-              <svg viewBox="0 0 24 24">
-                <path class="folder-back" d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-                <path class="folder-front" d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
-              </svg>
-              <span>Project 30</span>
-            </label> -->
-              <!-- ADD A NEW FOLDER ICON ABOVE THIS LINE -->
+              <label for="folder-ai-management" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>AI Management</span>
+              </label>
+
+              <label for="folder-apple-site" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Apple Site</span>
+              </label>
+
+              <label for="folder-instagram-page" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Instagram Page</span>
+              </label>
+
+              <label for="folder-logistics" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Logistics</span>
+              </label>
+
+              <label for="folder-ludo-design" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>LUDO DESIGN</span>
+              </label>
+              <label for="folder-motion-project" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Motion Project</span>
+              </label>
+              <label for="folder-movie-website" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Movie Website</span>
+              </label>
+
+              <label for="folder-palmpay" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Palmpay</span>
+              </label>
+              <label for="folder-printivo-site" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Printivo Site</span>
+              </label>
+              <label for="folder-sla-site" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>SLA Site</span>
+              </label>
+              <label for="folder-solar-system" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Solar System</span>
+              </label>
+
+              <label for="folder-tourism" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Tourism</span>
+              </label>
+              <label for="folder-web-dev" class="folder">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    class="folder-back"
+                    d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                  <path
+                    class="folder-front"
+                    d="M2 10a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+                <span>Web.Dev</span>
+              </label>
             </div>
           </div>
 
@@ -567,11 +651,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>A Static Website</span>
               </div>
-              <a href="downloads/a-static-website.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/a-static-website.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -581,24 +674,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/a-static-website/index.html.txt" target="code-a-static-website" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/a-static-website/index.html.txt"
+                    target="code-a-static-website"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/a-static-website/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/a-static-website/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/a-static-website/style.css" target="code-a-static-website" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/a-static-website/style.css"
+                    target="code-a-static-website"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-a-static-website" src="projects/a-static-website/index.html.txt" title="Code of A Static Website"></iframe>
+              <iframe
+                name="code-a-static-website"
+                src="projects/a-static-website/index.html.txt"
+                title="Code of A Static Website"
+              ></iframe>
             </div>
           </div>
 
@@ -611,11 +734,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>AI Management</span>
               </div>
-              <a href="downloads/ai-management.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/ai-management.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -625,24 +757,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/ai-management/index.html.txt" target="code-ai-management" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/ai-management/index.html.txt"
+                    target="code-ai-management"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/ai-management/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/ai-management/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/ai-management/style.css" target="code-ai-management" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/ai-management/style.css"
+                    target="code-ai-management"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-ai-management" src="projects/ai-management/index.html.txt" title="Code of AI Management"></iframe>
+              <iframe
+                name="code-ai-management"
+                src="projects/ai-management/index.html.txt"
+                title="Code of AI Management"
+              ></iframe>
             </div>
           </div>
 
@@ -655,11 +817,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Apple Site</span>
               </div>
-              <a href="downloads/apple-site.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/apple-site.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -669,24 +840,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/apple-site/index.html.txt" target="code-apple-site" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/apple-site/index.html.txt"
+                    target="code-apple-site"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/apple-site/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/apple-site/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/apple-site/style.css" target="code-apple-site" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/apple-site/style.css"
+                    target="code-apple-site"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-apple-site" src="projects/apple-site/index.html.txt" title="Code of Apple Site"></iframe>
+              <iframe
+                name="code-apple-site"
+                src="projects/apple-site/index.html.txt"
+                title="Code of Apple Site"
+              ></iframe>
             </div>
           </div>
 
@@ -699,11 +900,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Ayobami_Tech_Blog_HTML</span>
               </div>
-              <a href="downloads/ayobami-tech-blog-html.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/ayobami-tech-blog-html.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -713,24 +923,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/ayobami-tech-blog-html/index.html.txt" target="code-ayobami-tech-blog-html" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/ayobami-tech-blog-html/index.html.txt"
+                    target="code-ayobami-tech-blog-html"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/ayobami-tech-blog-html/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/ayobami-tech-blog-html/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/ayobami-tech-blog-html/style.css" target="code-ayobami-tech-blog-html" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/ayobami-tech-blog-html/style.css"
+                    target="code-ayobami-tech-blog-html"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-ayobami-tech-blog-html" src="projects/ayobami-tech-blog-html/index.html.txt" title="Code of Ayobami_Tech_Blog_HTML"></iframe>
+              <iframe
+                name="code-ayobami-tech-blog-html"
+                src="projects/ayobami-tech-blog-html/index.html.txt"
+                title="Code of Ayobami_Tech_Blog_HTML"
+              ></iframe>
             </div>
           </div>
 
@@ -743,11 +983,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Bank Logos</span>
               </div>
-              <a href="downloads/bank-logos.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/bank-logos.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -757,24 +1006,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/bank-logos/index.html.txt" target="code-bank-logos" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/bank-logos/index.html.txt"
+                    target="code-bank-logos"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/bank-logos/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/bank-logos/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/bank-logos/style.css" target="code-bank-logos" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/bank-logos/style.css"
+                    target="code-bank-logos"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-bank-logos" src="projects/bank-logos/index.html.txt" title="Code of Bank Logos"></iframe>
+              <iframe
+                name="code-bank-logos"
+                src="projects/bank-logos/index.html.txt"
+                title="Code of Bank Logos"
+              ></iframe>
             </div>
           </div>
 
@@ -787,11 +1066,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Instagram Page</span>
               </div>
-              <a href="downloads/instagram-page.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/instagram-page.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -801,24 +1089,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/instagram-page/index.html.txt" target="code-instagram-page" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/instagram-page/index.html.txt"
+                    target="code-instagram-page"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/instagram-page/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/instagram-page/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/instagram-page/style.css" target="code-instagram-page" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/instagram-page/style.css"
+                    target="code-instagram-page"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-instagram-page" src="projects/instagram-page/index.html.txt" title="Code of Instagram Page"></iframe>
+              <iframe
+                name="code-instagram-page"
+                src="projects/instagram-page/index.html.txt"
+                title="Code of Instagram Page"
+              ></iframe>
             </div>
           </div>
 
@@ -831,11 +1149,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Intro. Assignment</span>
               </div>
-              <a href="downloads/intro-assignment.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/intro-assignment.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -845,24 +1172,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/intro-assignment/index.html.txt" target="code-intro-assignment" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/intro-assignment/index.html.txt"
+                    target="code-intro-assignment"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/intro-assignment/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/intro-assignment/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/intro-assignment/style.css" target="code-intro-assignment" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/intro-assignment/style.css"
+                    target="code-intro-assignment"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-intro-assignment" src="projects/intro-assignment/index.html.txt" title="Code of Intro. Assignment"></iframe>
+              <iframe
+                name="code-intro-assignment"
+                src="projects/intro-assignment/index.html.txt"
+                title="Code of Intro. Assignment"
+              ></iframe>
             </div>
           </div>
 
@@ -875,11 +1232,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Logistics</span>
               </div>
-              <a href="downloads/logistics.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/logistics.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -889,24 +1255,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/logistics/index.html.txt" target="code-logistics" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/logistics/index.html.txt"
+                    target="code-logistics"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/logistics/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/logistics/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/logistics/style.css" target="code-logistics" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/logistics/style.css"
+                    target="code-logistics"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-logistics" src="projects/logistics/index.html.txt" title="Code of Logistics"></iframe>
+              <iframe
+                name="code-logistics"
+                src="projects/logistics/index.html.txt"
+                title="Code of Logistics"
+              ></iframe>
             </div>
           </div>
 
@@ -919,11 +1315,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Ludo Board</span>
               </div>
-              <a href="downloads/ludo-board.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/ludo-board.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -933,24 +1338,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/ludo-board/index.html.txt" target="code-ludo-board" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/ludo-board/index.html.txt"
+                    target="code-ludo-board"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/ludo-board/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/ludo-board/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/ludo-board/style.css" target="code-ludo-board" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/ludo-board/style.css"
+                    target="code-ludo-board"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-ludo-board" src="projects/ludo-board/index.html.txt" title="Code of Ludo Board"></iframe>
+              <iframe
+                name="code-ludo-board"
+                src="projects/ludo-board/index.html.txt"
+                title="Code of Ludo Board"
+              ></iframe>
             </div>
           </div>
 
@@ -963,11 +1398,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>LUDO DESIGN</span>
               </div>
-              <a href="downloads/ludo-design.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/ludo-design.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -977,24 +1421,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/ludo-design/index.html.txt" target="code-ludo-design" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/ludo-design/index.html.txt"
+                    target="code-ludo-design"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/ludo-design/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/ludo-design/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/ludo-design/style.css" target="code-ludo-design" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/ludo-design/style.css"
+                    target="code-ludo-design"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-ludo-design" src="projects/ludo-design/index.html.txt" title="Code of LUDO DESIGN"></iframe>
+              <iframe
+                name="code-ludo-design"
+                src="projects/ludo-design/index.html.txt"
+                title="Code of LUDO DESIGN"
+              ></iframe>
             </div>
           </div>
 
@@ -1007,11 +1481,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Motion Project</span>
               </div>
-              <a href="downloads/motion-project.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/motion-project.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1021,24 +1504,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/motion-project/index.html.txt" target="code-motion-project" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/motion-project/index.html.txt"
+                    target="code-motion-project"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/motion-project/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/motion-project/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/motion-project/style.css" target="code-motion-project" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/motion-project/style.css"
+                    target="code-motion-project"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-motion-project" src="projects/motion-project/index.html.txt" title="Code of Motion Project"></iframe>
+              <iframe
+                name="code-motion-project"
+                src="projects/motion-project/index.html.txt"
+                title="Code of Motion Project"
+              ></iframe>
             </div>
           </div>
 
@@ -1051,11 +1564,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Movie Website</span>
               </div>
-              <a href="downloads/movie-website.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/movie-website.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1065,24 +1587,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/movie-website/index.html.txt" target="code-movie-website" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/movie-website/index.html.txt"
+                    target="code-movie-website"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/movie-website/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/movie-website/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/movie-website/style.css" target="code-movie-website" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/movie-website/style.css"
+                    target="code-movie-website"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-movie-website" src="projects/movie-website/index.html.txt" title="Code of Movie Website"></iframe>
+              <iframe
+                name="code-movie-website"
+                src="projects/movie-website/index.html.txt"
+                title="Code of Movie Website"
+              ></iframe>
             </div>
           </div>
 
@@ -1095,11 +1647,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Multimedia</span>
               </div>
-              <a href="downloads/multimedia.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/multimedia.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1109,24 +1670,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/multimedia/index.html.txt" target="code-multimedia" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/multimedia/index.html.txt"
+                    target="code-multimedia"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/multimedia/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/multimedia/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/multimedia/style.css" target="code-multimedia" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/multimedia/style.css"
+                    target="code-multimedia"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-multimedia" src="projects/multimedia/index.html.txt" title="Code of Multimedia"></iframe>
+              <iframe
+                name="code-multimedia"
+                src="projects/multimedia/index.html.txt"
+                title="Code of Multimedia"
+              ></iframe>
             </div>
           </div>
 
@@ -1139,11 +1730,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Palmpay</span>
               </div>
-              <a href="downloads/palmpay.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/palmpay.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1153,24 +1753,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/palmpay/index.html.txt" target="code-palmpay" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/palmpay/index.html.txt"
+                    target="code-palmpay"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/palmpay/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/palmpay/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/palmpay/style.css" target="code-palmpay" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/palmpay/style.css"
+                    target="code-palmpay"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-palmpay" src="projects/palmpay/index.html.txt" title="Code of Palmpay"></iframe>
+              <iframe
+                name="code-palmpay"
+                src="projects/palmpay/index.html.txt"
+                title="Code of Palmpay"
+              ></iframe>
             </div>
           </div>
 
@@ -1183,11 +1813,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Printivo Site</span>
               </div>
-              <a href="downloads/printivo-site.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/printivo-site.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1197,24 +1836,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/printivo-site/index.html.txt" target="code-printivo-site" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/printivo-site/index.html.txt"
+                    target="code-printivo-site"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/printivo-site/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/printivo-site/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/printivo-site/style.css" target="code-printivo-site" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/printivo-site/style.css"
+                    target="code-printivo-site"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-printivo-site" src="projects/printivo-site/index.html.txt" title="Code of Printivo Site"></iframe>
+              <iframe
+                name="code-printivo-site"
+                src="projects/printivo-site/index.html.txt"
+                title="Code of Printivo Site"
+              ></iframe>
             </div>
           </div>
 
@@ -1227,11 +1896,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>SLA Site</span>
               </div>
-              <a href="downloads/sla-site.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/sla-site.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1241,24 +1919,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/sla-site/index.html.txt" target="code-sla-site" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/sla-site/index.html.txt"
+                    target="code-sla-site"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/sla-site/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/sla-site/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/sla-site/style.css" target="code-sla-site" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/sla-site/style.css"
+                    target="code-sla-site"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-sla-site" src="projects/sla-site/index.html.txt" title="Code of SLA Site"></iframe>
+              <iframe
+                name="code-sla-site"
+                src="projects/sla-site/index.html.txt"
+                title="Code of SLA Site"
+              ></iframe>
             </div>
           </div>
 
@@ -1271,11 +1979,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Solar System</span>
               </div>
-              <a href="downloads/solar-system.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/solar-system.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1285,24 +2002,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/solar-system/index.html.txt" target="code-solar-system" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/solar-system/index.html.txt"
+                    target="code-solar-system"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/solar-system/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/solar-system/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/solar-system/style.css" target="code-solar-system" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/solar-system/style.css"
+                    target="code-solar-system"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-solar-system" src="projects/solar-system/index.html.txt" title="Code of Solar System"></iframe>
+              <iframe
+                name="code-solar-system"
+                src="projects/solar-system/index.html.txt"
+                title="Code of Solar System"
+              ></iframe>
             </div>
           </div>
 
@@ -1315,11 +2062,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Thoughtbot Blog Website</span>
               </div>
-              <a href="downloads/thoughtbot-blog-website.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/thoughtbot-blog-website.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1329,24 +2085,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/thoughtbot-blog-website/index.html.txt" target="code-thoughtbot-blog-website" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/thoughtbot-blog-website/index.html.txt"
+                    target="code-thoughtbot-blog-website"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/thoughtbot-blog-website/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/thoughtbot-blog-website/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/thoughtbot-blog-website/style.css" target="code-thoughtbot-blog-website" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/thoughtbot-blog-website/style.css"
+                    target="code-thoughtbot-blog-website"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-thoughtbot-blog-website" src="projects/thoughtbot-blog-website/index.html.txt" title="Code of Thoughtbot Blog Website"></iframe>
+              <iframe
+                name="code-thoughtbot-blog-website"
+                src="projects/thoughtbot-blog-website/index.html.txt"
+                title="Code of Thoughtbot Blog Website"
+              ></iframe>
             </div>
           </div>
 
@@ -1359,11 +2145,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Tourism</span>
               </div>
-              <a href="downloads/tourism.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/tourism.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1373,24 +2168,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/tourism/index.html.txt" target="code-tourism" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/tourism/index.html.txt"
+                    target="code-tourism"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/tourism/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/tourism/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/tourism/style.css" target="code-tourism" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/tourism/style.css"
+                    target="code-tourism"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-tourism" src="projects/tourism/index.html.txt" title="Code of Tourism"></iframe>
+              <iframe
+                name="code-tourism"
+                src="projects/tourism/index.html.txt"
+                title="Code of Tourism"
+              ></iframe>
             </div>
           </div>
 
@@ -1403,11 +2228,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Web.Dev</span>
               </div>
-              <a href="downloads/web-dev.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/web-dev.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1417,24 +2251,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/web-dev/index.html.txt" target="code-web-dev" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/web-dev/index.html.txt"
+                    target="code-web-dev"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/web-dev/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/web-dev/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/web-dev/style.css" target="code-web-dev" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/web-dev/style.css"
+                    target="code-web-dev"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-web-dev" src="projects/web-dev/index.html.txt" title="Code of Web.Dev"></iframe>
+              <iframe
+                name="code-web-dev"
+                src="projects/web-dev/index.html.txt"
+                title="Code of Web.Dev"
+              ></iframe>
             </div>
           </div>
 
@@ -1447,11 +2311,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 21</span>
               </div>
-              <a href="downloads/project-21.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-21.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1461,24 +2334,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-21/index.html.txt" target="code-project-21" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-21/index.html.txt"
+                    target="code-project-21"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-21/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-21/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-21/style.css" target="code-project-21" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-21/style.css"
+                    target="code-project-21"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-21" src="projects/project-21/index.html.txt" title="Code of Project 21"></iframe>
+              <iframe
+                name="code-project-21"
+                src="projects/project-21/index.html.txt"
+                title="Code of Project 21"
+              ></iframe>
             </div>
           </div>
 
@@ -1491,11 +2394,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 22</span>
               </div>
-              <a href="downloads/project-22.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-22.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1505,24 +2417,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-22/index.html.txt" target="code-project-22" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-22/index.html.txt"
+                    target="code-project-22"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-22/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-22/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-22/style.css" target="code-project-22" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-22/style.css"
+                    target="code-project-22"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-22" src="projects/project-22/index.html.txt" title="Code of Project 22"></iframe>
+              <iframe
+                name="code-project-22"
+                src="projects/project-22/index.html.txt"
+                title="Code of Project 22"
+              ></iframe>
             </div>
           </div>
 
@@ -1535,11 +2477,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 23</span>
               </div>
-              <a href="downloads/project-23.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-23.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1549,24 +2500,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-23/index.html.txt" target="code-project-23" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-23/index.html.txt"
+                    target="code-project-23"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-23/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-23/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-23/style.css" target="code-project-23" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-23/style.css"
+                    target="code-project-23"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-23" src="projects/project-23/index.html.txt" title="Code of Project 23"></iframe>
+              <iframe
+                name="code-project-23"
+                src="projects/project-23/index.html.txt"
+                title="Code of Project 23"
+              ></iframe>
             </div>
           </div>
 
@@ -1579,11 +2560,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 24</span>
               </div>
-              <a href="downloads/project-24.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-24.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1593,24 +2583,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-24/index.html.txt" target="code-project-24" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-24/index.html.txt"
+                    target="code-project-24"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-24/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-24/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-24/style.css" target="code-project-24" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-24/style.css"
+                    target="code-project-24"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-24" src="projects/project-24/index.html.txt" title="Code of Project 24"></iframe>
+              <iframe
+                name="code-project-24"
+                src="projects/project-24/index.html.txt"
+                title="Code of Project 24"
+              ></iframe>
             </div>
           </div>
 
@@ -1623,11 +2643,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 25</span>
               </div>
-              <a href="downloads/project-25.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-25.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1637,24 +2666,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-25/index.html.txt" target="code-project-25" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-25/index.html.txt"
+                    target="code-project-25"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-25/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-25/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-25/style.css" target="code-project-25" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-25/style.css"
+                    target="code-project-25"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-25" src="projects/project-25/index.html.txt" title="Code of Project 25"></iframe>
+              <iframe
+                name="code-project-25"
+                src="projects/project-25/index.html.txt"
+                title="Code of Project 25"
+              ></iframe>
             </div>
           </div>
 
@@ -1667,11 +2726,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 26</span>
               </div>
-              <a href="downloads/project-26.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-26.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1681,24 +2749,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-26/index.html.txt" target="code-project-26" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-26/index.html.txt"
+                    target="code-project-26"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-26/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-26/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-26/style.css" target="code-project-26" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-26/style.css"
+                    target="code-project-26"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-26" src="projects/project-26/index.html.txt" title="Code of Project 26"></iframe>
+              <iframe
+                name="code-project-26"
+                src="projects/project-26/index.html.txt"
+                title="Code of Project 26"
+              ></iframe>
             </div>
           </div>
 
@@ -1711,11 +2809,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 27</span>
               </div>
-              <a href="downloads/project-27.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-27.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1725,24 +2832,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-27/index.html.txt" target="code-project-27" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-27/index.html.txt"
+                    target="code-project-27"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-27/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-27/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-27/style.css" target="code-project-27" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-27/style.css"
+                    target="code-project-27"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-27" src="projects/project-27/index.html.txt" title="Code of Project 27"></iframe>
+              <iframe
+                name="code-project-27"
+                src="projects/project-27/index.html.txt"
+                title="Code of Project 27"
+              ></iframe>
             </div>
           </div>
 
@@ -1755,11 +2892,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 28</span>
               </div>
-              <a href="downloads/project-28.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-28.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1769,24 +2915,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-28/index.html.txt" target="code-project-28" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-28/index.html.txt"
+                    target="code-project-28"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-28/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-28/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-28/style.css" target="code-project-28" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-28/style.css"
+                    target="code-project-28"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-28" src="projects/project-28/index.html.txt" title="Code of Project 28"></iframe>
+              <iframe
+                name="code-project-28"
+                src="projects/project-28/index.html.txt"
+                title="Code of Project 28"
+              ></iframe>
             </div>
           </div>
 
@@ -1799,11 +2975,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 29</span>
               </div>
-              <a href="downloads/project-29.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-29.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1813,24 +2998,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-29/index.html.txt" target="code-project-29" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-29/index.html.txt"
+                    target="code-project-29"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-29/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-29/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-29/style.css" target="code-project-29" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-29/style.css"
+                    target="code-project-29"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-29" src="projects/project-29/index.html.txt" title="Code of Project 29"></iframe>
+              <iframe
+                name="code-project-29"
+                src="projects/project-29/index.html.txt"
+                title="Code of Project 29"
+              ></iframe>
             </div>
           </div>
 
@@ -1843,11 +3058,20 @@
               </label>
               <div class="path">
                 <span>Projects</span>
-                <svg class="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+                <svg class="chevron" viewBox="0 0 24 24">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
                 <span>Project 30</span>
               </div>
-              <a href="downloads/project-30.zip" download class="bar-btn" title="Download this project as a zip file">
-                <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+              <a
+                href="downloads/project-30.zip"
+                download
+                class="bar-btn"
+                title="Download this project as a zip file"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
                 <span>Download</span>
               </a>
             </div>
@@ -1857,24 +3081,54 @@
                 <p class="file-list-title">Files</p>
 
                 <div class="file-row">
-                  <a href="projects/project-30/index.html.txt" target="code-project-30" class="file-name file-html">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M10 13l-2 2 2 2M14 13l2 2-2 2" /></svg>
+                  <a
+                    href="projects/project-30/index.html.txt"
+                    target="code-project-30"
+                    class="file-name file-html"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M10 13l-2 2 2 2M14 13l2 2-2 2" />
+                    </svg>
                     <span>index.html</span>
                   </a>
-                  <a href="projects/project-30/index.html" target="_blank" rel="noopener" class="file-open" title="Open in your browser">
-                    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                  <a
+                    href="projects/project-30/index.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="file-open"
+                    title="Open in your browser"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+                      />
+                    </svg>
                     <span>Open</span>
                   </a>
                 </div>
 
                 <div class="file-row">
-                  <a href="projects/project-30/style.css" target="code-project-30" class="file-name file-css">
-                    <svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z" /><path d="M14 3v5h5" /><path d="M9 13h6M9 17h4" /></svg>
+                  <a
+                    href="projects/project-30/style.css"
+                    target="code-project-30"
+                    class="file-name file-css"
+                  >
+                    <svg viewBox="0 0 24 24">
+                      <path d="M6 3h8l5 5v13H6z" />
+                      <path d="M14 3v5h5" />
+                      <path d="M9 13h6M9 17h4" />
+                    </svg>
                     <span>style.css</span>
                   </a>
                 </div>
               </div>
-              <iframe name="code-project-30" src="projects/project-30/index.html.txt" title="Code of Project 30"></iframe>
+              <iframe
+                name="code-project-30"
+                src="projects/project-30/index.html.txt"
+                title="Code of Project 30"
+              ></iframe>
             </div>
           </div>
 
@@ -1887,10 +3141,26 @@
         <div class="title-bar">
           <span class="title-text">Skills</span>
           <div class="title-buttons">
-            <label for="skills-min" class="win-btn btn-min" title="Minimize"></label>
-            <label for="skills-max" class="win-btn btn-max" title="Maximize"></label>
-            <label for="skills-open" class="win-btn btn-restore" title="Restore"></label>
-            <label for="skills-closed" class="win-btn btn-close" title="Close"></label>
+            <label
+              for="skills-min"
+              class="win-btn btn-min"
+              title="Minimize"
+            ></label>
+            <label
+              for="skills-max"
+              class="win-btn btn-max"
+              title="Maximize"
+            ></label>
+            <label
+              for="skills-open"
+              class="win-btn btn-restore"
+              title="Restore"
+            ></label>
+            <label
+              for="skills-closed"
+              class="win-btn btn-close"
+              title="Close"
+            ></label>
           </div>
         </div>
 
@@ -1898,7 +3168,9 @@
              percentage in TWO places: the number text and style="width: 90%" -->
         <div class="window-body">
           <h2>Skills</h2>
-          <p class="skills-intro">Things I know, and what I am still learning.</p>
+          <p class="skills-intro">
+            Things I know, and what I am still learning.
+          </p>
           <div class="skill">
             <div class="skill-top">
               <span>HTML</span>
@@ -1961,10 +3233,26 @@
         <div class="title-bar">
           <span class="title-text">Resume</span>
           <div class="title-buttons">
-            <label for="resume-min" class="win-btn btn-min" title="Minimize"></label>
-            <label for="resume-max" class="win-btn btn-max" title="Maximize"></label>
-            <label for="resume-open" class="win-btn btn-restore" title="Restore"></label>
-            <label for="resume-closed" class="win-btn btn-close" title="Close"></label>
+            <label
+              for="resume-min"
+              class="win-btn btn-min"
+              title="Minimize"
+            ></label>
+            <label
+              for="resume-max"
+              class="win-btn btn-max"
+              title="Maximize"
+            ></label>
+            <label
+              for="resume-open"
+              class="win-btn btn-restore"
+              title="Restore"
+            ></label>
+            <label
+              for="resume-closed"
+              class="win-btn btn-close"
+              title="Close"
+            ></label>
           </div>
         </div>
 
@@ -1976,17 +3264,24 @@
               <h2 class="resume-name">Ayobami</h2>
               <p class="resume-role">Front-End Developer (Student)</p>
             </div>
-            <a href="resume/Ayobami-Resume.pdf" download class="resume-download" title="Download my resume as a PDF">
-              <svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>
+            <a
+              href="resume/Ayobami-Resume.pdf"
+              download
+              class="resume-download"
+              title="Download my resume as a PDF"
+            >
+              <svg viewBox="0 0 24 24">
+                <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+              </svg>
               <span>Download PDF</span>
             </a>
           </div>
 
           <h3 class="resume-title">Summary</h3>
           <p class="resume-text">
-            Level 1 student at SQI College of ICT who builds websites with HTML and CSS.
-            I have built more than 20 projects, including websites, animations and a
-            working operating system made with no JavaScript.
+            Level 1 student at SQI College of ICT who builds websites with HTML
+            and CSS. I have built more than 20 projects, including websites,
+            animations and a working operating system made with no JavaScript.
           </p>
 
           <h3 class="resume-title">Education</h3>
@@ -2005,8 +3300,8 @@
 
           <h3 class="resume-title">Projects</h3>
           <p class="resume-text">
-            Websites, animations and design work. Open the Projects app to see the
-            code and run each one.
+            Websites, animations and design work. Open the Projects app to see
+            the code and run each one.
           </p>
           <label for="projects-open" class="resume-link">Open Projects</label>
         </div>
@@ -2017,10 +3312,26 @@
         <div class="title-bar">
           <span class="title-text">Contact</span>
           <div class="title-buttons">
-            <label for="contact-min" class="win-btn btn-min" title="Minimize"></label>
-            <label for="contact-max" class="win-btn btn-max" title="Maximize"></label>
-            <label for="contact-open" class="win-btn btn-restore" title="Restore"></label>
-            <label for="contact-closed" class="win-btn btn-close" title="Close"></label>
+            <label
+              for="contact-min"
+              class="win-btn btn-min"
+              title="Minimize"
+            ></label>
+            <label
+              for="contact-max"
+              class="win-btn btn-max"
+              title="Maximize"
+            ></label>
+            <label
+              for="contact-open"
+              class="win-btn btn-restore"
+              title="Restore"
+            ></label>
+            <label
+              for="contact-closed"
+              class="win-btn btn-close"
+              title="Close"
+            ></label>
           </div>
         </div>
 
@@ -2028,36 +3339,70 @@
              Each card is a normal link: change the href="" and the text. -->
         <div class="window-body">
           <h2>Get in touch</h2>
-          <p class="contact-intro">I would love to hear from you. Pick any link below.</p>
+          <p class="contact-intro">
+            I would love to hear from you. Pick any link below.
+          </p>
           <div class="contact-list">
-          <a href="mailto:your-email@example.com" class="contact-card">
-            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
-            <div class="contact-text">
-              <b>Email</b>
-              <span>your-email@example.com</span>
-            </div>
-          </a>
-          <a href="https://github.com/your-username" target="_blank" rel="noopener" class="contact-card">
-            <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5.1 5.1 0 0 0 19.9 1S18.7.7 16 2.5a13.4 13.4 0 0 0-7 0C6.3.7 5.1 1 5.1 1A5.1 5.1 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.8c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.6V22" /></svg>
-            <div class="contact-text">
-              <b>GitHub</b>
-              <span>github.com/your-username</span>
-            </div>
-          </a>
-          <a href="https://www.linkedin.com/in/your-name" target="_blank" rel="noopener" class="contact-card">
-            <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
-            <div class="contact-text">
-              <b>LinkedIn</b>
-              <span>linkedin.com/in/your-name</span>
-            </div>
-          </a>
-          <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="contact-card">
-            <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" /></svg>
-            <div class="contact-text">
-              <b>WhatsApp</b>
-              <span>+234 800 000 0000</span>
-            </div>
-          </a>
+            <a href="mailto:ayobamiadeleke334@gmail.com" class="contact-card">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+              <div class="contact-text">
+                <b>Email</b>
+                <span>ayobamiadeleke334@gmail.com</span>
+              </div>
+            </a>
+            <a
+              href="https://github.com/Ayobamz1"
+              target="_blank"
+              rel="noopener"
+              class="contact-card"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5.1 5.1 0 0 0 19.9 1S18.7.7 16 2.5a13.4 13.4 0 0 0-7 0C6.3.7 5.1 1 5.1 1A5.1 5.1 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.8c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"
+                />
+              </svg>
+              <div class="contact-text">
+                <b>GitHub</b>
+                <span>github.com/Ayobamz1</span>
+              </div>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/ayobami-adeleke-874ba2383"
+              target="_blank"
+              rel="noopener"
+              class="contact-card"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"
+                />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <div class="contact-text">
+                <b>LinkedIn</b>
+                <span>linkedin.com/in/ayobami-adeleke</span>
+              </div>
+            </a>
+            <a
+              href="https://wa.me/2349018298921"
+              target="_blank"
+              rel="noopener"
+              class="contact-card"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"
+                />
+              </svg>
+              <div class="contact-text">
+                <b>WhatsApp</b>
+                <span>+234 901 829 8921</span>
+              </div>
+            </a>
           </div>
         </div>
       </div>
@@ -2067,19 +3412,39 @@
         <div class="title-bar">
           <span class="title-text">Notepad</span>
           <div class="title-buttons">
-            <label for="notepad-min" class="win-btn btn-min" title="Minimize"></label>
-            <label for="notepad-max" class="win-btn btn-max" title="Maximize"></label>
-            <label for="notepad-open" class="win-btn btn-restore" title="Restore"></label>
-            <label for="notepad-closed" class="win-btn btn-close" title="Close"></label>
+            <label
+              for="notepad-min"
+              class="win-btn btn-min"
+              title="Minimize"
+            ></label>
+            <label
+              for="notepad-max"
+              class="win-btn btn-max"
+              title="Maximize"
+            ></label>
+            <label
+              for="notepad-open"
+              class="win-btn btn-restore"
+              title="Restore"
+            ></label>
+            <label
+              for="notepad-closed"
+              class="win-btn btn-close"
+              title="Close"
+            ></label>
           </div>
         </div>
 
         <!-- NOTEPAD: a real text box. Type in it. The text stays until the page is refreshed. -->
         <div class="notepad">
-          <textarea class="notepad-text" spellcheck="false" placeholder="Start typing...">Welcome to Notepad!
-
+          <textarea
+            class="notepad-text"
+            spellcheck="false"
+            placeholder="Start typing..."
+          >Welcome to Notepad!
 Click here and type anything you like.
-Your text stays here while this page is open.</textarea>
+Your text stays here while this page is open.</textarea
+          >
           <div class="notepad-status">
             <span>Plain text</span>
             <span>UTF-8</span>
@@ -2092,10 +3457,26 @@ Your text stays here while this page is open.</textarea>
         <div class="title-bar">
           <span class="title-text">Settings</span>
           <div class="title-buttons">
-            <label for="settings-min" class="win-btn btn-min" title="Minimize"></label>
-            <label for="settings-max" class="win-btn btn-max" title="Maximize"></label>
-            <label for="settings-open" class="win-btn btn-restore" title="Restore"></label>
-            <label for="settings-closed" class="win-btn btn-close" title="Close"></label>
+            <label
+              for="settings-min"
+              class="win-btn btn-min"
+              title="Minimize"
+            ></label>
+            <label
+              for="settings-max"
+              class="win-btn btn-max"
+              title="Maximize"
+            ></label>
+            <label
+              for="settings-open"
+              class="win-btn btn-restore"
+              title="Restore"
+            ></label>
+            <label
+              for="settings-closed"
+              class="win-btn btn-close"
+              title="Close"
+            ></label>
           </div>
         </div>
 
@@ -2108,7 +3489,11 @@ Your text stays here while this page is open.</textarea>
               <b>Animations</b>
               <span>Windows pop open, bars grow, menus slide</span>
             </div>
-            <label for="anim-on" class="switch" title="Turn animations on or off">
+            <label
+              for="anim-on"
+              class="switch"
+              title="Turn animations on or off"
+            >
               <span class="switch-knob"></span>
             </label>
           </div>
@@ -2116,11 +3501,21 @@ Your text stays here while this page is open.</textarea>
           <!-- About this O.S card -->
           <div class="settings-card">
             <div class="settings-card-title">About this O.S</div>
-            <div class="settings-line"><span>Name</span><span>Ayobamz O.S</span></div>
-            <div class="settings-line"><span>User</span><span>Ayobami</span></div>
-            <div class="settings-line"><span>Built with</span><span>HTML + CSS only</span></div>
-            <div class="settings-line"><span>JavaScript</span><span>None</span></div>
-            <div class="settings-line"><span>Version</span><span>1.0</span></div>
+            <div class="settings-line">
+              <span>Name</span><span>Ayobamz O.S</span>
+            </div>
+            <div class="settings-line">
+              <span>User</span><span>Ayobami</span>
+            </div>
+            <div class="settings-line">
+              <span>Built with</span><span>HTML + CSS only</span>
+            </div>
+            <div class="settings-line">
+              <span>JavaScript</span><span>None</span>
+            </div>
+            <div class="settings-line">
+              <span>Version</span><span>1.0</span>
+            </div>
           </div>
         </div>
       </div>
@@ -2130,10 +3525,26 @@ Your text stays here while this page is open.</textarea>
         <div class="title-bar">
           <span class="title-text">Recycle Bin</span>
           <div class="title-buttons">
-            <label for="bin-min" class="win-btn btn-min" title="Minimize"></label>
-            <label for="bin-max" class="win-btn btn-max" title="Maximize"></label>
-            <label for="bin-open" class="win-btn btn-restore" title="Restore"></label>
-            <label for="bin-closed" class="win-btn btn-close" title="Close"></label>
+            <label
+              for="bin-min"
+              class="win-btn btn-min"
+              title="Minimize"
+            ></label>
+            <label
+              for="bin-max"
+              class="win-btn btn-max"
+              title="Maximize"
+            ></label>
+            <label
+              for="bin-open"
+              class="win-btn btn-restore"
+              title="Restore"
+            ></label>
+            <label
+              for="bin-closed"
+              class="win-btn btn-close"
+              title="Close"
+            ></label>
           </div>
         </div>
 
@@ -2174,44 +3585,72 @@ Your text stays here while this page is open.</textarea>
         <!-- MIDDLE: pinned apps -->
         <div class="tb-center">
           <!-- Projects -->
-          <label for="projects-open" class="tb-app tb-projects icon-yellow" title="Projects">
+          <label
+            for="projects-open"
+            class="tb-app tb-projects icon-yellow"
+            title="Projects"
+          >
             <svg viewBox="0 0 24 24">
-            <path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <path
+                d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+              />
             </svg>
           </label>
           <!-- About Me -->
-          <label for="about-open" class="tb-app tb-about icon-blue" title="About Me">
+          <label
+            for="about-open"
+            class="tb-app tb-about icon-blue"
+            title="About Me"
+          >
             <svg viewBox="0 0 24 24">
-            <circle cx="12" cy="8" r="4" />
-            <path d="M4 21c0-4 4-7 8-7s8 3 8 7" />
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21c0-4 4-7 8-7s8 3 8 7" />
             </svg>
           </label>
           <!-- Skills -->
-          <label for="skills-open" class="tb-app tb-skills icon-purple" title="Skills">
+          <label
+            for="skills-open"
+            class="tb-app tb-skills icon-purple"
+            title="Skills"
+          >
             <svg viewBox="0 0 24 24">
-            <polygon points="12 3 14.8 9 21.5 9.8 16.5 14.4 17.9 21 12 17.7 6.1 21 7.5 14.4 2.5 9.8 9.2 9" />
+              <polygon
+                points="12 3 14.8 9 21.5 9.8 16.5 14.4 17.9 21 12 17.7 6.1 21 7.5 14.4 2.5 9.8 9.2 9"
+              />
             </svg>
           </label>
           <!-- Resume -->
-          <label for="resume-open" class="tb-app tb-resume icon-green" title="Resume">
+          <label
+            for="resume-open"
+            class="tb-app tb-resume icon-green"
+            title="Resume"
+          >
             <svg viewBox="0 0 24 24">
-            <path d="M6 3h8l5 5v13H6z" />
-            <path d="M14 3v5h5" />
-            <path d="M9 13h7M9 17h5" />
+              <path d="M6 3h8l5 5v13H6z" />
+              <path d="M14 3v5h5" />
+              <path d="M9 13h7M9 17h5" />
             </svg>
           </label>
           <!-- Contact -->
-          <label for="contact-open" class="tb-app tb-contact icon-orange" title="Contact">
+          <label
+            for="contact-open"
+            class="tb-app tb-contact icon-orange"
+            title="Contact"
+          >
             <svg viewBox="0 0 24 24">
-            <rect x="3" y="5" width="18" height="14" rx="2" />
-            <path d="M3 7l9 6 9-6" />
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" />
             </svg>
           </label>
           <!-- Notepad -->
-          <label for="notepad-open" class="tb-app tb-notepad icon-pink" title="Notepad">
+          <label
+            for="notepad-open"
+            class="tb-app tb-notepad icon-pink"
+            title="Notepad"
+          >
             <svg viewBox="0 0 24 24">
-            <rect x="5" y="3" width="14" height="18" rx="2" />
-            <path d="M9 8h6M9 12h6M9 16h4" />
+              <rect x="5" y="3" width="14" height="18" rx="2" />
+              <path d="M9 8h6M9 12h6M9 16h4" />
             </svg>
           </label>
         </div>
@@ -2221,7 +3660,9 @@ Your text stays here while this page is open.</textarea>
           <div class="tray-group">
             <!-- wifi -->
             <svg viewBox="0 0 24 24">
-              <path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0" />
+              <path
+                d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"
+              />
               <circle cx="12" cy="19.5" r="1" fill="white" />
             </svg>
             <!-- sound -->
@@ -2254,10 +3695,6 @@ Your text stays here while this page is open.</textarea>
         </div>
       </div>
 
-      <!-- ========== START MENU ==========
-           Opens when the "sys-start" radio is selected.
-           The invisible label below covers the whole screen behind the menu,
-           so clicking anywhere outside the menu selects "sys-desktop" = closes it. -->
       <label for="sys-desktop" class="start-overlay"></label>
 
       <div class="start-menu">
@@ -2266,7 +3703,11 @@ Your text stays here while this page is open.</textarea>
             <circle cx="11" cy="11" r="6.5" />
             <path d="M16 16l5 5" />
           </svg>
-          <input type="text" class="start-search-input" placeholder="Search for apps and files" />
+          <input
+            type="text"
+            class="start-search-input"
+            placeholder="Search for apps and files"
+          />
         </div>
 
         <p class="start-heading">Pinned</p>
@@ -2280,13 +3721,17 @@ Your text stays here while this page is open.</textarea>
           </label>
           <label for="projects-open" class="start-app icon-yellow">
             <svg viewBox="0 0 24 24">
-              <path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <path
+                d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+              />
             </svg>
             <span>Projects</span>
           </label>
           <label for="skills-open" class="start-app icon-purple">
             <svg viewBox="0 0 24 24">
-              <polygon points="12 3 14.8 9 21.5 9.8 16.5 14.4 17.9 21 12 17.7 6.1 21 7.5 14.4 2.5 9.8 9.2 9" />
+              <polygon
+                points="12 3 14.8 9 21.5 9.8 16.5 14.4 17.9 21 12 17.7 6.1 21 7.5 14.4 2.5 9.8 9.2 9"
+              />
             </svg>
             <span>Skills</span>
           </label>
@@ -2316,7 +3761,9 @@ Your text stays here while this page is open.</textarea>
             <svg viewBox="0 0 24 24">
               <circle cx="12" cy="12" r="6" />
               <circle cx="12" cy="12" r="2.5" />
-              <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" />
+              <path
+                d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"
+              />
             </svg>
             <span>Settings</span>
           </label>

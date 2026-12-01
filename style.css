@@ -26,7 +26,7 @@ body {
 
 /* --- THE PURE CSS STATE CONTROLLERS --- */
 .state-toggle {
-  display: none; /* Hides both control checkboxes */
+  display: none; 
 }
 
 /* --- BACKGROUND MANAGEMENT --- */
@@ -41,9 +41,8 @@ body {
     filter 0.8s ease-in-out,
     opacity 0.8s ease-in-out;
 }
-/* Lock Screen Background (Blurred Bloom effect) */
+
 .bg-lock {
-  /* background: radial-gradient(circle at center, #2d3856 0%, #0b0f19 100%); */
   background-image: url(images/Windows\ Lock\ Screen.jpg);
   background-repeat: no-repeat;
   background-position: center;
@@ -51,7 +50,6 @@ body {
 }
 /* Desktop Background (Clearer, lighter bloom) */
 .bg-desktop {
-  /* background: radial-gradient(circle at center, #3a4874 0%, #05070b 100%); */
   background-image: url(images/Windows\ 11\ wallpaper\ yellow=blue\ UA.jpg);
   background-repeat: no-repeat;
   background-position: center;
@@ -162,9 +160,6 @@ body {
   font-size: 20px;
 }
 
-/* CSS-only replacement for the old onfocus/onblur JavaScript:
-   when you click inside the box, the "Password" hint fades away.
-   When you click out and the box is empty, it fades back in. */
 
 /* Arrow button styled as an HTML Label link */
 .submit-label-btn {
@@ -219,12 +214,6 @@ body {
   justify-content: flex-end; /* Pushes taskbar to bottom */
 }
 
-/* =========================================================
-   STEP 3: WINDOWS 11 TASKBAR
-   ========================================================= */
-
-/* The bar itself. z-index keeps it ABOVE any window.
-   justify-content: space-between pushes the 3 zones apart. */
 .win11-taskbar {
   position: relative;
   z-index: 20;
@@ -239,8 +228,6 @@ body {
   padding: 0 8px;
 }
 
-/* Left and right zones both take equal space (flex: 1),
-   which keeps the middle zone perfectly centered. */
 .tb-left,
 .tb-right {
   flex: 1;
@@ -256,7 +243,7 @@ body {
   gap: 4px;
 }
 
-/* --- Start button: the 4-colour logo made from 4 small squares --- */
+
 .start-button {
   width: 40px;
   height: 40px;
@@ -342,12 +329,11 @@ body {
   stroke-linejoin: round;
   transition: transform 0.1s;
 }
-/* little "press" effect when you click */
+
 .tb-app:active svg {
   transform: scale(0.85);
-}
+} 
 
-/* The small bar under an icon. Hidden (width 0) until its window is open. */
 .tb-app::after {
   content: "";
   position: absolute;
@@ -360,9 +346,6 @@ body {
   transition: width 0.2s, left 0.2s;
 }
 
-/* OPEN or MAXIMIZED window -> long blue bar + soft highlight.
-   "#about-open:checked ~ .desktop-screen .tb-about" means:
-   "if the About Me radio is ticked as open, change the About Me taskbar icon". */
 #projects-open:checked ~ .desktop-screen .tb-projects,
 #projects-max:checked ~ .desktop-screen .tb-projects,
 #about-open:checked ~ .desktop-screen .tb-about,
@@ -393,7 +376,6 @@ body {
   left: 13px;
 }
 
-/* MINIMIZED window -> only a short grey dot-bar (click the icon to bring it back) */
 #projects-min:checked ~ .desktop-screen .tb-projects::after,
 #about-min:checked ~ .desktop-screen .tb-about::after,
 #skills-min:checked ~ .desktop-screen .tb-skills::after,
@@ -464,12 +446,6 @@ body {
   line-height: 1.35;
 }
 
-/* --- THE CSS TRANSITION FLOW LOGIC ---
-   Same ideas as before, but now driven by ONE group of radio buttons
-   (sys-lock / sys-signin / sys-desktop / sys-start / sys-off). */
-
-/* SIGN-IN, DESKTOP and START: the lock-screen clock slides away
-   and the "click to continue" layer is removed */
 #sys-signin:checked ~ .lock-screen-content,
 #sys-desktop:checked ~ .lock-screen-content,
 #sys-start:checked ~ .lock-screen-content {
@@ -540,15 +516,6 @@ body {
   to   { opacity: 1; }
 }
 
-/* =========================================================
-   STEP 1: DESKTOP ICONS
-   ========================================================= */
-
-/* The shelf that holds all icons.
-   flex: 1                   -> take all the space above the taskbar
-   flex-direction: column    -> stack the icons downwards
-   flex-wrap: wrap           -> if the screen is too short, start a second column
-   align-content: flex-start -> keep the columns on the LEFT side */
 .desktop-icons {
   flex: 1;
   min-height: 0; /* lets the shelf shrink so extra icons wrap to a new column */
@@ -580,11 +547,6 @@ body {
   border-color: rgba(255, 255, 255, 0.2);
 }
 
-/* The SVG picture.
-   fill: none           -> draw only outlines, no colour inside
-   stroke-width         -> how thick the lines are
-   stroke-linecap/join  -> rounded line ends, so it looks friendly
-   (the line colour comes from the colour classes below) */
 .desktop-icon svg {
   width: 34px;
   height: 34px;
@@ -602,8 +564,6 @@ body {
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
 }
 
-/* One colour per icon. "stroke" is the colour of the SVG lines.
-   These work for the desktop icons, the taskbar AND the Start menu. */
 .icon-blue svg   { stroke: #4fc3f7; }
 .icon-yellow svg { stroke: #ffd43b; }
 .icon-purple svg { stroke: #a78bfa; }
@@ -613,16 +573,6 @@ body {
 .icon-grey svg   { stroke: #cbd5e1; }
 .icon-teal svg   { stroke: #2dd4bf; }
 
-/* =========================================================
-   STEP 2: THE REUSABLE WINDOW
-   Every window is built from the SAME classes, so you never
-   write new CSS when you add a window. Just copy the HTML.
-   ========================================================= */
-
-/* --- The window box ---
-   position: absolute -> it floats on the desktop
-   display: none      -> hidden until it is opened
-   (each window's own position and size are set further down) */
 .window {
   position: absolute;
   left: 200px;
@@ -635,16 +585,12 @@ body {
   overflow: hidden;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  /* see-through dark glass: you can faintly see the wallpaper behind */
   background: rgba(38, 36, 36, 0.62);
-  /* backdrop-filter blurs whatever is BEHIND the window (the glass effect) */
   backdrop-filter: blur(14px);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
   animation: window-pop 0.3s ease-out;
 }
 
-/* --- Where each window starts, and how big it is ---
-   To move a window, change its left / top numbers. */
 .win-about { left: 230px; top: 40px; width: 480px; height: 430px; }
 .win-projects { left: 190px; top: 40px; width: 880px; height: 560px; }
 .win-skills { left: 260px; top: 60px; width: 520px; height: 450px; }
@@ -654,8 +600,6 @@ body {
 .win-settings { left: 360px; top: 100px; width: 520px; height: 440px; }
 .win-bin { left: 390px; top: 90px; width: 480px; height: 320px; }
 
-/* Each time a window opens it grows in a little, fades in,
-   and the glass blur "focuses" from 0 to 14px */
 @keyframes window-pop {
   from {
     transform: scale(0.95);
@@ -669,10 +613,6 @@ body {
     }
 }
 
-/* How a window opens, minimizes, maximizes and closes is decided by
-   its 4 radio buttons. Those rules are in the "WINDOW STATES" section
-   at the bottom of this file. */
-
 /* --- Title bar --- */
 .title-bar {
   display: flex;
@@ -681,7 +621,6 @@ body {
   height: 40px;
   flex-shrink: 0;
   padding-left: 14px;
-  /* no separate bar colour: the title bar is part of the same glass */
   background: transparent;
   font-size: 12px;
   font-weight: 600;
@@ -693,7 +632,6 @@ body {
   height: 100%;
 }
 
-/* --- The 3 round-corner-free buttons: minimize, maximize, close --- */
 .win-btn {
   width: 46px;
   display: flex;
@@ -730,11 +668,6 @@ body {
   line-height: 1.5;
 }
 
-/* --- Title-bar button symbols, drawn with CSS ---
-   Each button is empty. ::before and ::after are two extra pieces
-   inside the button that we can draw lines and squares with.
-   Each button is 46px wide and 40px tall. "left" and "top" place a
-   piece inside it. */
 .win-btn {
   position: relative;
 }
@@ -797,10 +730,6 @@ body {
   transform: rotate(-45deg);
 }
 
-/* =========================================================
-   STEP 4: START MENU
-   ========================================================= */
-
 /* --- Start button: two invisible click areas stacked on the logo --- */
 .start-button {
   position: relative;
@@ -816,8 +745,7 @@ body {
 .close-hit {
   display: none;
 }
-/* when the menu is open: show the "close" area, hide the "open" one,
-   and keep the button softly highlighted */
+
 #sys-start:checked ~ .desktop-screen .close-hit {
   display: block;
 }
@@ -991,21 +919,6 @@ body {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-
-/* =========================================================
-   WINDOW STATES
-   One block per window. Each block does 3 things:
-     1. shows the window when its "open" or "max" radio is ticked
-     2. stretches the window when "max" is ticked
-        (it sticks to the left, top and right edges and stops 48px
-         above the bottom, so the taskbar stays visible)
-     3. swaps the maximize button for the restore button
-   When "closed" or "min" is ticked, no rule shows the window, so it
-   stays hidden (display: none, set on .window).
-   How to read:  #about-open:checked ~ .desktop-screen .win-about
-   = "when the about-open radio is ticked, find the desktop that comes
-      after it, and inside it find the About Me window".
-   ========================================================= */
 
 /* ----- About Me window ----- */
 #about-open:checked ~ .desktop-screen .win-about,
@@ -1183,9 +1096,6 @@ body {
   display: flex;
 }
 
-/* =========================================================
-   STEP 5: PROJECTS FILE EXPLORER
-   ========================================================= */
 
 /* The area under the title bar. It fills the rest of the window. */
 .explorer {
@@ -1195,8 +1105,6 @@ body {
   flex-direction: column;
 }
 
-/* Every "page" of the explorer (home + one per project).
-   Hidden by default. Only the one whose radio is ticked is shown. */
 .view {
   display: none;
   flex: 1;
@@ -1528,12 +1436,6 @@ body {
 #folder-project-30:checked ~ .view-project-30 {
   display: flex;
 }
-/* To add one more project, copy the 3 lines above and change the name:
-   #folder-my-quiz:checked ~ .view-my-quiz { display: flex; } */
-
-/* =========================================================
-   STEP 6: THE APP WINDOWS
-   ========================================================= */
 
 /* ---------- ABOUT ME ---------- */
 .about {
@@ -1626,8 +1528,7 @@ body {
   background: rgba(255, 255, 255, 0.12);
   overflow: hidden;
 }
-/* the coloured bar. Its width comes from style="width: 90%" in the HTML.
-   The animation makes it grow from 0 each time the window opens. */
+
 .skill-fill {
   height: 100%;
   border-radius: 8px;
@@ -1813,9 +1714,6 @@ body {
   font-size: 11px;
 }
 
-/* =========================================================
-   STEP 7: SETTINGS, ANIMATIONS, HOVER EFFECTS, SMALL SCREENS
-   ========================================================= */
 
 /* ---------- SETTINGS WINDOW ---------- */
 .settings-row {
